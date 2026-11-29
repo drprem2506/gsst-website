@@ -69,6 +69,9 @@
 .sim .loops{display:grid;gap:10px;margin:14px 0}.sim .loop{padding:12px 14px;border-radius:10px;border:1px solid var(--line)}.sim .loop b{display:block}
 .sim .five{display:grid;gap:8px;margin-top:10px}.sim .five div{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:start}
 .sim .five p{max-width:none}
+.sim .aar{margin-top:22px;padding:16px 18px;border-radius:12px;background:var(--tint);border-left:4px solid var(--green)}
+.sim .aar h3{font-size:22px}
+.sim .aar ol{margin:10px 0 0;padding-left:22px}.sim .aar li{margin-bottom:8px;max-width:none}.sim .aar li b{display:block}
 .sim .five .n{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-family:var(--display);color:#1d2925}
 @media(max-width:760px){.sim .g .x{display:none}.sim .dash{grid-template-columns:repeat(3,minmax(0,1fr))}.sim .hid{grid-column:1/-1}.sim .g .v{font-size:28px}}
 .sim-sources{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-top:8px}
@@ -280,6 +283,11 @@ function sendResearch(){
     fatigue: Math.round(S.fatigue), trust: Math.round(S.trust), rework: Math.round(S.rework), scope: Math.round(S.scope), play: plays };
   try { fetch(ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(payload) }).catch(() => {}); } catch (e) {}
 }
+function changedLine(){
+  const n = S.picks.filter((p, i) => first[i] && first[i] !== p).length;
+  if (n === 0) return "You kept your first choice after every challenge. What made you confident, and was there a moment you nearly changed your mind?";
+  return `You changed your choice after the challenge in ${n} of 4 quarters. What made you reconsider, and when did you stick with your first idea?`;
+}
 function debrief(){
   const final = S.history[S.history.length-1];
   sendResearch();
@@ -297,6 +305,16 @@ function debrief(){
       <div><span class="n" style="background:#9fd8e6">3</span><p style="margin:0"><b>The structure:</b> the loops above, many working through the hidden measures and with delays.</p></div>
       <div><span class="n" style="background:#c9b6e8">4</span><p style="margin:0"><b>Beliefs and purpose:</b> your choices suggest this belief: <i>${esc(belief())}</i> Is that what you believe about deadlines where you work?</p></div>
       <div><span class="n" style="background:#a6dcbc">5</span><p style="margin:0"><b>The small change:</b> here, the lever was the late changes, found by asking the people closest to the work. Where might the lever be in your own organisation?</p></div>
+    </div>
+    <div class="aar">
+      <h3>Talk it through</h3>
+      <ol>
+        <li><b>What did you expect?</b> When you made your first choice, what did you expect it to achieve, and what actually happened?</li>
+        <li><b>When did you notice?</b> At what point did you sense something building that the dashboard did not show?</li>
+        <li><b>What made you change course?</b> ${changedLine()}</li>
+        <li><b>What will you take back?</b> Where do you see this pattern at work, and what is one thing you would do differently?</li>
+      </ol>
+      <p class="hint" style="margin:8px 0 0;max-width:none">Playing with your team? Each play on your own, then discuss these questions together.</p>
     </div>
     <div class="nav" style="margin-top:22px"><button class="b go" id="again2">Play again with different choices</button><a class="b" href="health-check.html" style="text-decoration:none;display:inline-flex;align-items:center">Try the Health Check</a><a class="b" href="model.html" style="text-decoration:none;display:inline-flex;align-items:center">Back to the model</a></div>
     <p class="hint" style="margin-top:16px">A simplified model for learning, not a forecast.</p>`;
