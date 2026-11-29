@@ -148,6 +148,13 @@
       ctx.fill();
       ctx.fillStyle = "rgba(86,101,95,.95)"; ctx.fillText(txt, x, y);
     }
+    var cr = "The World in Flux Matrix \u00a9 GSST 2026", cfs = W < 420 ? 9.5 : 11;   // credit, top-left corner
+    ctx.font = "400 " + cfs + "px 'Source Sans 3', system-ui, sans-serif"; ctx.textAlign = "left";
+    var cw = ctx.measureText(cr).width + 12;
+    ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.beginPath();
+    if (ctx.roundRect) ctx.roundRect(6, 6, cw, cfs + 9, 8); else ctx.rect(6, 6, cw, cfs + 9);
+    ctx.fill();
+    ctx.fillStyle = "rgba(86,101,95,.85)"; ctx.fillText(cr, 12, 6 + (cfs + 9) / 2);
     ctx.restore();
   }
 
