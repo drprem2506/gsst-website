@@ -207,7 +207,7 @@
   var btn = document.getElementById("flux-pause");
   function start() { if (running || userPaused || !visible || (reduce && !optIn)) return; running = true; last = performance.now(); requestAnimationFrame(frame); }
   function stop() { running = false; }
-  function setBtn() { if (!btn) return; var on = running || (!userPaused && !(reduce && !optIn)); btn.textContent = on ? "Pause" : "Play"; btn.setAttribute("aria-pressed", on ? "false" : "true"); }
+  function setBtn() { if (!btn) return; var on = running || (!userPaused && !(reduce && !optIn)); btn.textContent = on ? "Pause" : (userPaused ? "Resume" : "Start"); btn.setAttribute("aria-pressed", on ? "false" : "true"); }
   if (btn) btn.addEventListener("click", function () {
     if (running) { userPaused = true; stop(); } else { userPaused = false; optIn = true; start(); }
     setBtn();

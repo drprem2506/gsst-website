@@ -506,3 +506,4 @@ body.presenting { font-size: 1.15rem; }
 .flux-key li { display: flex; gap: 8px; align-items: flex-start; line-height: 1.35; }
 .flux-key svg { flex: none; width: 18px; height: 18px; margin-top: 1px; }
 @media (max-width: 520px) { .flux-key { grid-template-columns: 1fr; } }
+.flux-credit{display:block;margin-top:10px;font-size:13px;font-style:normal;color:var(--muted);letter-spacing:.02em}
