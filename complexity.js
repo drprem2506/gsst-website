@@ -148,7 +148,7 @@
       ctx.fill();
       ctx.fillStyle = "rgba(86,101,95,.95)"; ctx.fillText(txt, x, y);
     }
-    var cr = "The World in Flux Matrix \u00a9 GSST 2026", cfs = W < 420 ? 9.5 : 11;   // credit, top-left corner
+    var cr = "The GSST Ripple Matrix \u00a9 2026", cfs = W < 420 ? 9.5 : 11;   // credit, top-left corner
     ctx.font = "400 " + cfs + "px 'Source Sans 3', system-ui, sans-serif"; ctx.textAlign = "left";
     var cw = ctx.measureText(cr).width + 12;
     ctx.fillStyle = "rgba(255,255,255,.85)"; ctx.beginPath();
