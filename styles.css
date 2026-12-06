@@ -509,3 +509,18 @@ body.presenting { font-size: 1.15rem; }
 .flux-credit{display:block;margin-top:10px;font-size:13px;font-style:normal;color:var(--muted);letter-spacing:.02em}
 .flux-fig .flux-credit{margin:6px 0 0;text-align:right;font-size:13px;color:var(--muted);max-width:none}
 .flux-fig .flux-credit + .flux-hint{margin-top:2px}
+/* Thinking Smarter Pathway */
+.pathway{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:none}
+.pw-step{background:color-mix(in srgb,var(--c) 22%,#fff);border:1px solid color-mix(in srgb,var(--c) 60%,#fff);border-top:6px solid var(--c);border-radius:16px;padding:18px 18px 16px;position:relative}
+.pw-step:not(:last-child)::after{content:"\2192";position:absolute;right:-16px;top:22px;font-size:20px;color:var(--muted)}
+.pw-top{display:flex;align-items:center;gap:10px}
+.pw-n{flex:none;width:32px;height:32px;border-radius:50%;background:var(--c);display:flex;align-items:center;justify-content:center;font-family:"Oswald",sans-serif;font-weight:600}
+.pw-step h3{margin:0;font-size:1.35rem;text-transform:uppercase;letter-spacing:.04em}
+.pw-step p{margin:10px 0 8px;max-width:none}
+.pw-step ul{list-style:none;margin:0;padding:0}
+.pw-step li li{margin:4px 0}
+.pw-step a{font-weight:600}
+.pw-offer{margin-top:22px;font-weight:600}
+.flux-ask{border-left:4px solid var(--red,#c8372d);padding:6px 0 6px 14px;margin-top:14px}
+@media(max-width:900px){.pathway{grid-template-columns:repeat(2,1fr)}.pw-step::after{display:none}}
+@media(max-width:520px){.pathway{grid-template-columns:1fr}}
