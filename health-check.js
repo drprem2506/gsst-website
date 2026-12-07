@@ -336,7 +336,7 @@
     }).join("");
     var mine = r.areas.slice().sort(function (a, b) { return a.self - b.self || a.score - b.score; })[0];
     return "<div class=\"card\" id=\"hc-self-card\"><h3>You and your organisation</h3>" +
-      "<p class=\"muted\">Your own practices (I) next to how you rated your organisation (we). The gaps show where you can lead and where you may need support.</p>" +
+      "<p class=\"muted\">Your own practices (I) next to how you rated your organisation (we). The gaps show where you can lead and where additional support would help.</p>" +
       rows +
       "<div class=\"gap-action\"><strong>Your own next step: " + esc(mine.name.toLowerCase()) + ".</strong> " + esc(SELF_TIPS[mine.id]) + "</div></div>";
   }
