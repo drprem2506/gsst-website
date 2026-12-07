@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en-SG">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optimising Whole-of-Government (WOG) | GSST</title>
+<meta name="description" content="Optimising WOG, an interactive model from GSST: four agencies serve the same families. See why each can hit its own target while the whole falls short, and what changes when they work as one.">
+<link rel="canonical" href="https://globalsystemsthinking.org/optimising-wog.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Global School of Systems Thinking">
+<meta property="og:url" content="https://globalsystemsthinking.org/optimising-wog.html">
+<meta property="og:title" content="Optimising Whole-of-Government (WOG) | GSST">
+<meta property="og:description" content="Optimising WOG, an interactive model from GSST: four agencies serve the same families. See why each can hit its own target while the whole falls short, and what changes when they work as one.">
+<meta property="og:image" content="https://globalsystemsthinking.org/assets/share/og-model.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Optimising Whole-of-Government (WOG) | GSST">
+<meta name="twitter:description" content="Optimising WOG, an interactive model from GSST: four agencies serve the same families. See why each can hit its own target while the whole falls short, and what changes when they work as one.">
+<meta name="twitter:image" content="https://globalsystemsthinking.org/assets/share/og-model.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="styles.css?v=20261207d">
+<script src="share.js?v=20261124a" defer></script>
+</head>
+<body id="top">
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/logo.png" alt="The Global School of Systems Thinking" width="863" height="240"></a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="organisations.html" aria-current="page">Organisations</a>
+      <a href="schools.html">Schools</a>
+      <a href="model.html">Our Model</a>
+      <a href="health-check.html">Health Check</a>
+      <a href="people.html">Our People</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="page-intro">
+  <div class="wrap">
+    <span class="eyebrow"><a href="organisations.html#governance">Governance</a> &middot; Interactive model</span>
+    <h1>Optimising Whole-of-Government</h1>
+    <p class="lead">Four agencies serve the same families. Some families need help from two agencies at once. See what happens when each agency works for its own target, and what changes when they work as one.</p>
+    <p class="wog-tie"><strong>Zoom out, zoom in.</strong> Systems thinking means moving between the big picture and the detail. Zoom out, and the <a href="index.html#world">GSST Ripple Matrix</a> shows how one change can travel from one person to the whole world. Zoom in, and this model shows one place where ripples often stop: the boundaries between agencies. Then zoom out again to see what it means for the families they serve. Before you start, ask: <strong>Who else might be affected? How could the consequences come back to us?</strong></p>
+  </div>
+</section>
+
+<section class="wog" style="padding-top:8px">
+  <div class="wrap">
+    <div class="wog-grid">
+      <div class="wog-controls">
+        <h2 class="wog-h"><span class="wog-n">1</span>Choose a starting point</h2>
+        <div class="wog-presets">
+          <button class="b" data-p="silo">Working in silos</button>
+          <button class="b" data-p="lead">One agency takes the lead</button>
+          <button class="b" data-p="wog">Working as one</button>
+        </div>
+        <p class="wog-note" id="wog-pdesc"></p>
+        <h2 class="wog-h"><span class="wog-n">2</span>Each agency's effort devoted to joint work</h2>
+        <p class="wog-note">The share of each agency's own staff time and resources. Each is separate: do not add them together.</p>
+        <div id="wog-sliders"></div>
+        <h2 class="wog-h"><span class="wog-n">3</span>Set up the system</h2>
+        <label class="wog-sw"><input type="checkbox" id="sw-shared"> <span><b>Shared outcome measures</b><br>Agencies are assessed on outcomes achieved for families, as well as their individual targets</span></label>
+        <label class="wog-sw"><input type="checkbox" id="sw-pool"> <span><b>Joint funding</b><br>Agencies contribute resources to a shared budget for work across institutional boundaries</span></label>
+      </div>
+      <figure class="wog-fig">
+        <svg id="wog-svg" viewBox="0 0 600 470" role="img" aria-labelledby="wog-title wog-desc">
+          <title id="wog-title">Four agencies around the families they serve</title>
+          <desc id="wog-desc">Lines between agencies are dotted boundaries when agencies work apart and become solid as they work together. Each dot in the centre is a family; filled dots are families who receive coordinated support.</desc>
+          <g id="wog-links"></g>
+          <circle cx="300" cy="235" r="112" fill="#f5f8f6" stroke="#dfe8e2" stroke-width="2"/>
+          <text x="300" y="148" text-anchor="middle" class="wog-ctr">Families with joined-up needs</text>
+          <g id="wog-dots"></g>
+          <g id="wog-rip"></g>
+          <g id="wog-nodes"></g>
+          <text x="590" y="462" text-anchor="end" class="wog-cr">Optimising WOG &#169; GSST 2026</text>
+        </svg>
+        <figcaption><span class="k k-on"></span> Family receives coordinated support &nbsp; <span class="k k-off"></span> Family still faces gaps between services<br><span class="wog-tap">Tap an agency to send out a ripple.</span></figcaption>
+      </figure>
+    </div>
+
+    <h2 class="wog-h" style="margin-top:30px"><span class="wog-n">4</span>Compare the results</h2>
+    <div class="wog-board">
+      <div class="wog-own">
+        <h3 class="wog-h3">Individual agency performance</h3>
+        <div id="wog-bars"></div>
+      </div>
+      <div class="wog-whole">
+        <h3 class="wog-h3">The whole</h3>
+        <div class="wog-big"><span id="wog-pct">0</span>%</div>
+        <p class="wog-sub">of families with joined-up needs get the help they need</p>
+        <p class="wog-reward" id="wog-reward"></p>
+      </div>
+    </div>
+
+    <h2 class="wog-h" style="margin-top:26px"><span class="wog-n">5</span>Understand the difference</h2>
+    <p class="wog-insight" id="wog-insight" aria-live="polite"></p>
+    <p class="wog-q">Are your agencies optimising their own performance, or improving outcomes for the people they serve?</p>
+
+    <p class="wog-struct"><strong>Structure drives behaviour.</strong> No agency in this model is careless or unwilling. Each responds sensibly to the way its work is funded, measured and rewarded. Change those arrangements, and the same people, working just as hard, can produce a different result.</p>
+
+    <details class="wog-more">
+      <summary>Two ways of measuring performance</summary>
+      <p>Moving from working in silos to working as one, each agency's own score falls from 86% to 75%, while the share of families helped rises from 23% to 70%.</p>
+    <ul><li><strong>Individual performance:</strong> how well does each agency meet its own targets?</li>
+    <li><strong>Collective performance:</strong> how well does the system respond to what families require?</li></ul>
+    <p>Both measures matter. The problem arises when the first receives greater recognition than the second.</p></details>
+
+    <details class="wog-more">
+      <summary>How the model works</summary>
+      <p><strong>Individual agency performance.</strong> Each agency starts at 90% of its own target. Effort moved to joint work is effort taken from its own work, so its score falls as joint work rises. Without joint funding, joint work also comes out of the agency's own budget, so its score falls further.</p>
+      <p><strong>Outcomes for families.</strong> Each of the 30 families needs help from a particular pair of agencies, such as health and housing, and some families' situations are harder than others. A little help gets through informally, but a family receives coordinated support only when <em>both</em> of its agencies put enough effort into joint work. One agency taking the lead helps its own families a little; it cannot close the gap alone. Shared outcome measures make joint effort more effective, because agencies aim at the same result.</p>
+      <p><strong>How the arrangements affect behaviour.</strong> Without shared outcome measures, overall performance counts only individual agency results, so joint work lowers an agency's score and is hard to sustain. With them, overall performance is the average of individual agency results and the outcome for families, so joint work is recognised. Joint funding lowers the cost of joint work to each agency.</p>
+    </details>
+
+    <details class="wog-more">
+      <summary>Why these numbers</summary>
+      <p>The model separates three things: how agencies divide their effort, how each agency scores against its own target, and how many families are helped. The numbers are illustrative modelling choices, not drawn from any government's data:</p>
+      <ul>
+        <li><strong>90% starting score:</strong> agencies focused on their own responsibilities generally perform well against their own targets. The problem is not poor performance by individual agencies, but the gaps between their responsibilities.</li>
+        <li><strong>10% joint work in silos:</strong> some informal cooperation still takes place, even when agencies work independently. The model calculates that 23% of families receive help even when agencies work in silos. This comes from the model's illustrative settings, not from research.</li>
+        <li><strong>80% joint work for the lead agency:</strong> even when one agency makes a substantial effort, it cannot address problems that require contributions from other agencies. Some needs fall between institutional responsibilities.</li>
+        <li><strong>60% joint work when working as one:</strong> a substantial share of effort goes to joint work, while agencies continue delivering their own services. This creates more opportunities to address families' needs across boundaries.</li>
+        <li><strong>The cost of joint work:</strong> joint work takes time and resources. For every 10 percentage points of effort devoted to joint work, an agency's own score falls by 2.5 points with joint funding, or by 4 points without it.</li>
+      </ul>
+      <p>Change the numbers and the size of the effects changes. The direction of the results remains the same.</p>
+    </details>
+
+    <details class="wog-more">
+      <summary>What's behind the model</summary>
+      <table class="wog-refs">
+        <tr><th>Research foundation</th><th>What it explains</th></tr>
+        <tr><td>Peter Senge, <em>The Fifth Discipline</em> (1990); Donella Meadows, <em>Thinking in Systems</em> (2008)</td><td>How structures, rules and feedback influence behaviour and system outcomes.</td></tr>
+        <tr><td>Tom Christensen and Per L&aelig;greid, &ldquo;The Whole-of-Government Approach to Public Sector Reform&rdquo;, <em>Public Administration Review</em> (2007)</td><td>Why government agencies develop separate responsibilities, and why coordination across organisational boundaries is challenging.</td></tr>
+        <tr><td>Gemma Carey and Brad Crammond, &ldquo;What Works in Joined-Up Government?&rdquo;, <em>International Journal of Public Administration</em> (2015)</td><td>Why effective collaboration takes more than bringing agencies together.</td></tr>
+        <tr><td>Jim Hyde, <em>Australia and New Zealand Health Policy</em> (2008)</td><td>Why organisational capability and institutional conditions matter when putting joined-up approaches into practice.</td></tr>
+      </table>
+      <p>These studies support the direction of the relationships shown in the model. They do not establish the specific percentages or other numbers used, which are illustrative. This is a simplified model for learning, not a forecast.</p>
+    </details>
+
+    <p class="wog-levels"><strong>The same pattern at every level.</strong> The agencies here could just as well be departments in one organisation, teams within a department, subject areas in a school, or different levels of government. Whenever each part is funded, measured and rewarded for its own results, individual parts can succeed while the whole falls short. The question is not whether people work harder or communicate better, but whether the arrangements recognise and reward outcomes that cross boundaries. How are the parts of your own organisation rewarded?</p>
+
+    <p class="wog-close">Working across boundaries is an ongoing public-service capability, not a one-off initiative. We help public officers develop the capacity to understand the wider system, recognise interdependencies and act collectively.</p>
+    <div class="nav" style="margin-top:18px"><a class="b go" href="organisations.html#governance">Governance and how we help</a> <a class="b" href="index.html#world">Zoom out: the Ripple Matrix</a> <a class="b" href="simulation.html">Try the deadline simulation</a></div>
+  </div>
+</section>
+
+<style>
+.wog-tie{max-width:46rem;margin-top:14px;padding:12px 16px;background:#f5f8f6;border-radius:12px;font-size:1rem}
+.wog .b{display:inline-block;border:1.5px solid var(--green,#1f5c40);background:#fff;color:var(--green,#1f5c40);border-radius:999px;padding:8px 16px;font:600 .95rem "Source Sans 3",system-ui,sans-serif;cursor:pointer;text-decoration:none;margin:0 6px 8px 0}
+.wog .b.go,.wog .b.on{background:var(--green,#1f5c40);color:#fff}
+.wog-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px;align-items:start}
+.wog-h{font-size:1.05rem;margin:20px 0 10px;letter-spacing:.04em;display:flex;align-items:center;gap:10px}
+.wog-controls .wog-h:first-child{margin-top:0}
+.wog-n{flex:none;width:28px;height:28px;border-radius:50%;background:#1f5c40;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:.9rem}
+.wog-h3{font-size:1rem;margin:0 0 10px;letter-spacing:.04em}
+.wog-note{font-size:.92rem;color:var(--muted);margin:0 0 10px;max-width:none}
+.wog-sl{margin-bottom:12px}
+.wog-sl label{display:flex;justify-content:space-between;font-weight:600;font-size:.98rem}
+.wog-sl label span:last-child{font-weight:400;color:var(--muted);font-size:.9rem}
+.wog-sl input{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:999px;background:linear-gradient(to right,var(--c) var(--v,10%),#e3e9e5 var(--v,10%));margin:10px 0 4px}
+.wog-sl input::-webkit-slider-thumb{-webkit-appearance:none;width:20px;height:20px;border-radius:50%;background:#fff;border:4px solid var(--c);cursor:pointer}
+.wog-sl input::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:4px solid var(--c);cursor:pointer}
+.wog-sw{display:flex;gap:10px;align-items:flex-start;margin-bottom:12px;font-size:.95rem;line-height:1.35;cursor:pointer}
+.wog-sw input{margin-top:4px;width:18px;height:18px;accent-color:#1f5c40;flex:none}
+.wog-sw span{color:var(--muted)}.wog-sw b{color:var(--ink,#1d2a24)}
+.wog-fig{margin:0;background:#fff;border:1px solid #dfe8e2;border-radius:18px;padding:10px}
+.wog-fig svg{width:100%;height:auto;display:block}
+.wog-fig figcaption{font-size:.9rem;color:var(--muted);text-align:center;margin:4px 0 2px;line-height:1.6}
+.wog-tap{font-style:italic}
+.wog-fig .k{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:-1px;margin-right:4px}
+.k-on{background:#2c7a55}.k-off{border:2px solid #b9c4be;background:#fff}
+.wog-ctr{font:600 14px "Source Sans 3",system-ui,sans-serif;fill:#56655f}
+.wog-cr{font:400 11px "Source Sans 3",system-ui,sans-serif;fill:#8a968f}
+.wog-node{cursor:pointer}.wog-node text{font:600 15px "Source Sans 3",system-ui,sans-serif;fill:#1d2a24;pointer-events:none}
+.wog-node:focus{outline:none}.wog-node:focus circle{stroke-width:6}
+.wog-board{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px}
+.wog-bar{display:grid;grid-template-columns:110px 1fr 44px;gap:10px;align-items:center;margin-bottom:9px;font-weight:600;font-size:.95rem}
+.wog-track{height:14px;background:#eef2ef;border-radius:999px;overflow:hidden}
+.wog-fill{height:100%;border-radius:999px;transition:width .35s}
+.wog-whole{background:#f5f8f6;border-radius:16px;padding:18px 20px}
+.wog-big{font:600 3.2rem/1 "Oswald",sans-serif;color:#1f5c40}
+.wog-sub{margin:6px 0 10px;font-weight:600;max-width:none}
+.wog-reward{font-size:.92rem;color:var(--muted);margin:0;max-width:none}
+.wog-insight{margin:0;padding:14px 18px;border-left:5px solid #c8372d;background:#fff;border-radius:0 12px 12px 0;font-weight:600;max-width:none}
+.wog-q{margin-top:14px;font-style:italic;font-size:1.05rem;max-width:none}
+.wog-more{margin-top:20px}.wog-more summary{cursor:pointer;font-weight:600}.wog-more p{max-width:none}
+.wog-close{margin-top:22px;max-width:none}
+.wog-refs{width:100%;border-collapse:collapse;font-size:.92rem;margin:8px 0}.wog-refs th,.wog-refs td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #e3e9e5}.wog-refs th{font-weight:600}
+.wog-two{margin-top:16px;padding:14px 18px;border-left:4px solid #2e7d5b;background:#fff}.wog-two p{margin:0 0 8px;max-width:none}.wog-two ul{margin:0 0 8px}
+.wog-struct,.wog-levels{margin-top:16px;max-width:none}.wog-levels{padding:14px 18px;background:#f5f8f6;border-radius:12px}
+.wog-more ul{margin:0 0 10px;padding-left:20px}.wog-more li{margin-bottom:6px;max-width:none}
+@media(max-width:860px){.wog-grid,.wog-board{grid-template-columns:1fr}.wog-fig{order:-1}}
+@media(prefers-reduced-motion:reduce){.wog-fill{transition:none}}
+</style>
+
+<script>
+(function(){
+  const A=[{n:"Health",c:"#2c7a55",x:120,y:78},{n:"Education",c:"#3b7fa8",x:480,y:78},{n:"Housing",c:"#b8862b",x:120,y:392},{n:"Employment",c:"#7a5fa8",x:480,y:392}];
+  const PAIRS=[[0,1],[0,2],[0,3],[1,2],[1,3],[2,3]];
+  const S={j:[10,10,10,10],shared:false,pool:false,preset:"silo"};
+  let seed=7; const rnd=()=>{seed=(seed*16807)%2147483647;return seed/2147483647;};
+  const F=[]; for(let i=0;i<30;i++){F.push({p:PAIRS[i%6],t:0.04+rnd()*0.72});}
+  const NS="http://www.w3.org/2000/svg";
+  const mk=(t,a)=>{const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);return e;};
+  const reduce=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const box=document.getElementById("wog-sliders");
+  A.forEach((a,i)=>{const d=document.createElement("div");d.className="wog-sl";d.style.setProperty("--c",a.c);
+    d.innerHTML=`<label for="sl${i}"><span>${a.n}</span><span id="slv${i}"></span></label><input type="range" id="sl${i}" min="0" max="100" step="5">`;
+    box.appendChild(d); d.querySelector("input").addEventListener("input",e=>{S.j[i]=+e.target.value;S.preset=null;draw();});});
+  document.getElementById("sw-shared").addEventListener("change",e=>{S.shared=e.target.checked;S.preset=null;draw();});
+  document.getElementById("sw-pool").addEventListener("change",e=>{S.pool=e.target.checked;S.preset=null;draw();});
+  const P={silo:[[10,10,10,10],false,false,"Agencies focus on their own targets, budgets and responsibilities."],
+           lead:[[80,10,10,10],false,false,"One agency, here Health, takes responsibility, with limited involvement from the others."],
+           wog:[[60,60,60,60],true,true,"Agencies share responsibility, resources and outcomes."]};
+  document.querySelectorAll(".wog-presets .b").forEach(b=>b.addEventListener("click",()=>{const p=P[b.dataset.p];S.j=p[0].slice();S.shared=p[1];S.pool=p[2];S.preset=b.dataset.p;draw();}));
+  const gN=document.getElementById("wog-nodes"),gL=document.getElementById("wog-links"),gD=document.getElementById("wog-dots"),gR=document.getElementById("wog-rip");
+  A.forEach((a,i)=>{const g=mk("g",{class:"wog-node",tabindex:0,role:"button","aria-label":"Send a ripple from "+a.n});
+    g.appendChild(mk("circle",{cx:a.x,cy:a.y,r:48,fill:"#fff",stroke:a.c,"stroke-width":4}));
+    const t=mk("text",{x:a.x,y:a.y+5,"text-anchor":"middle"});t.textContent=a.n;g.appendChild(t);gN.appendChild(g);
+    g.addEventListener("click",()=>ripple(i));g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();ripple(i);}});});
+  const L=PAIRS.map(([i,k])=>{const l=mk("line",{x1:A[i].x,y1:A[i].y,x2:A[k].x,y2:A[k].y,stroke:"#9fb3a8","stroke-linecap":"round"});gL.appendChild(l);return l;});
+  const D=F.map((f,i)=>{const col=i%6,row=Math.floor(i/6);const c=mk("circle",{cx:300+(col-2.5)*30,cy:180+row*28,r:9});const t=mk("title",{});c.appendChild(t);gD.appendChild(c);return c;});
+  const bars=document.getElementById("wog-bars");
+  A.forEach((a,i)=>{const d=document.createElement("div");d.className="wog-bar";d.innerHTML=`<span>${a.n}</span><div class="wog-track"><div class="wog-fill" id="bf${i}" style="background:${a.c}"></div></div><span id="bv${i}"></span>`;bars.appendChild(d);});
+  let helpedNow=[];
+  function ripple(i){
+    const a=A[i],reach=60+2.3*S.j[i];
+    const c=mk("circle",{cx:a.x,cy:a.y,r:48,fill:"none",stroke:a.c,"stroke-width":3,opacity:.7,"stroke-dasharray":S.j[i]<25?"6 6":"none"});gR.appendChild(c);
+    if(reduce){c.setAttribute("r",reach);setTimeout(()=>c.remove(),700);}else{
+      const t0=performance.now(),dur=1100;(function step(t){const k=Math.min(1,Math.max(0,(t-t0)/dur));c.setAttribute("r",48+(reach-48)*k);c.setAttribute("opacity",.7*(1-k));if(k<1)requestAnimationFrame(step);else c.remove();})(t0);}
+    setTimeout(()=>{F.forEach((f,n)=>{if((f.p[0]===i||f.p[1]===i)&&helpedNow[n]){const d=D[n];d.setAttribute("r",12);setTimeout(()=>d.setAttribute("r",9),350);}});},reduce?0:650);
+  }
+  function draw(){
+    const own=S.j.map(j=>Math.round(90-0.25*j-(S.pool?0:0.15*j)));
+    const m=S.shared?1:0.75;let helped=0;helpedNow=[];
+    F.forEach((f,i)=>{const a=S.j[f.p[0]]/100,b=S.j[f.p[1]]/100;
+      const e=0.25+(0.45*Math.min(a,b)+0.1*(a+b)/2)*m;const ok=e>f.t;helpedNow[i]=ok;if(ok)helped++;
+      D[i].setAttribute("fill",ok?"#2c7a55":"#fff");D[i].setAttribute("stroke",ok?"#2c7a55":"#b9c4be");D[i].setAttribute("stroke-width",2);
+      D[i].firstChild.textContent=`Needs ${A[f.p[0]].n} and ${A[f.p[1]].n}: `+(ok?"receives coordinated support":"still faces gaps between services");});
+    PAIRS.forEach(([i,k],n)=>{const mm=Math.min(S.j[i],S.j[k]);L[n].setAttribute("stroke-width",1+mm/9);L[n].setAttribute("stroke-dasharray",mm<20?"4 7":"none");L[n].setAttribute("opacity",0.35+mm/160);});
+    const pct=Math.round(helped/F.length*100);
+    A.forEach((a,i)=>{const sl=document.getElementById("sl"+i);sl.value=S.j[i];sl.style.setProperty("--v",S.j[i]+"%");
+      document.getElementById("slv"+i).textContent=`${S.j[i]}% joint · ${100-S.j[i]}% own work`;
+      document.getElementById("bf"+i).style.width=own[i]+"%";document.getElementById("bv"+i).textContent=own[i]+"%";});
+    document.getElementById("sw-shared").checked=S.shared;document.getElementById("sw-pool").checked=S.pool;
+    document.querySelectorAll(".wog-presets .b").forEach(b=>b.classList.toggle("on",b.dataset.p===S.preset));
+    document.getElementById("wog-pdesc").textContent=S.preset?P[S.preset][3]:"Your own settings.";
+    document.getElementById("wog-pct").textContent=pct;
+    const avgOwn=Math.round(own.reduce((x,y)=>x+y)/4);
+    document.getElementById("wog-reward").textContent=S.shared
+      ?`Overall performance reflects both individual agency results and the outcomes achieved collectively: ${Math.round((avgOwn+pct)/2)}%.`
+      :`Overall performance counts only individual agency results: ${avgOwn}%. The outcome for families is not counted.`;
+    const hi=S.j.filter(j=>j>=50).length,avg=S.j.reduce((x,y)=>x+y)/4;
+    let msg;
+    if(avg<25&&hi===0) msg="Every agency performs well against its own target, yet most families with joined-up needs still face gaps between services.";
+    else if(hi===1&&avg<40) msg="One agency takes the lead and its own score falls, but a family needs both of its agencies to join up. Only a few more families are helped.";
+    else if(hi>=2&&!S.shared) msg="Agencies are working together, but they are still judged only on their individual targets. Their scores fall, so the effort is hard to sustain.";
+    else if(hi>=2&&S.shared&&!S.pool) msg="Joint work is now recognised, but it still comes out of each agency's own budget. Joint funding would ease the cost.";
+    else if(hi>=3&&S.shared&&S.pool) msg="Joint work is recognised and funded. Individual agency scores dip slightly, but more families receive the help they need. The collective result is better than agencies working separately.";
+    else msg="Try moving two agencies that share families, such as Health and Housing, towards joint work together.";
+    document.getElementById("wog-insight").textContent=msg;
+  }
+  draw();
+})();
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; 2026 The Global School of Systems Thinking. All rights reserved. You may quote and share the GSST Thinking Smarter Model and the content on this site with credit to GSST. Please <a href="mailto:globalsystemsthinking@gmail.com">ask us</a> for permission to use them in training, workshops or publications.</span>
+    <nav aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="organisations.html">Organisations</a>
+      <a href="schools.html">Schools</a>
+      <a href="model.html">Our Model</a>
+      <a href="health-check.html">Health Check</a>
+      <a href="people.html">Our People</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:globalsystemsthinking@gmail.com">globalsystemsthinking@gmail.com</a>
+    </nav>
+  </div>
+</footer>
+</body>
+</html>

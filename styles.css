@@ -545,3 +545,9 @@ body.presenting { font-size: 1.15rem; }
 #governance .hint{font-size:.9rem;color:var(--muted);margin-top:20px}
 @media(max-width:1000px){.gov-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:560px){.gov-grid{grid-template-columns:1fr}}
+.flux-more{margin-top:8px;font-weight:600}
+.gov-try{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-top:26px;padding:20px 24px;background:#f5f8f6;border:1px solid #dfe8e2;border-left:6px solid #1f5c40;border-radius:14px}
+.gov-try h3{margin:6px 0 6px;font-size:1.3rem}.gov-try p{margin:0;max-width:none}
+.gov-try .btn{flex:none;background:#1f5c40;color:#fff;border-radius:999px;padding:10px 20px;font-weight:600;text-decoration:none}
+@media(max-width:700px){.gov-try{flex-direction:column;align-items:flex-start}}
+.wog .page-intro .eyebrow a,.page-intro .eyebrow a{color:inherit}
