@@ -50,17 +50,22 @@
   <div class="wrap">
     <div class="wog-grid">
       <div class="wog-controls">
+        <p class="wog-role"><strong>Your role.</strong> In this model, you take the view of those who design how the system works, such as senior leaders in a central agency, a ministry or a board. You decide how much each agency puts into joint work, and how agencies are measured and funded. In reality, most people work in one agency. As you try the model, notice how choices that make sense inside one agency play out for the whole.</p>
         <h2 class="wog-h"><span class="wog-n">1</span>Choose a starting point</h2>
+        <p class="wog-note">The centre of the diagram shows 30 families. Each family's situation involves two agencies at once: for example, a parent with a health condition who is also at risk of losing the family home. A family receives coordinated support only when both agencies work together on its case. Otherwise, it falls into the gaps between services: repeating its story, being sent elsewhere, or waiting while each agency deals only with its own part. Start with one of three common ways of working:</p>
         <div class="wog-presets">
           <button class="b" data-p="silo">Working in silos</button>
           <button class="b" data-p="lead">One agency takes the lead</button>
           <button class="b" data-p="wog">Working as one</button>
         </div>
         <p class="wog-note" id="wog-pdesc"></p>
+        <p class="wog-note">Then use the sliders and switches below to try your own settings.</p>
         <h2 class="wog-h"><span class="wog-n">2</span>Each agency's effort devoted to joint work</h2>
-        <p class="wog-note">The share of each agency's own staff time and resources. Each is separate: do not add them together.</p>
+        <p class="wog-note">Each agency has its own work and its own targets. Health treats patients, Education supports students, Housing helps people find homes and Employment helps people into work. Joint work means time spent with other agencies on shared cases: sharing information, planning together and following a family through. Every hour given to joint work is an hour taken from the agency's own work.</p>
+        <p class="wog-note"><strong>Drag each slider</strong> to set the share of that agency's staff time and resources devoted to joint work. Each agency is separate: do not add them together.</p>
         <div id="wog-sliders"></div>
         <h2 class="wog-h"><span class="wog-n">3</span>Set up the system</h2>
+        <p class="wog-note">These two choices are about how the whole system is set up, not about any one agency. <strong>Switch each one on and off</strong>, and watch how the diagram and the results in step 4 change.</p>
         <label class="wog-sw"><input type="checkbox" id="sw-shared"> <span><b>Shared outcome measures</b><br>Agencies are assessed on outcomes achieved for families, as well as their individual targets</span></label>
         <label class="wog-sw"><input type="checkbox" id="sw-pool"> <span><b>Joint funding</b><br>Agencies contribute resources to a shared budget for work across institutional boundaries</span></label>
       </div>
@@ -189,6 +194,8 @@
 .wog-close{margin-top:22px;max-width:none}
 .wog-refs{width:100%;border-collapse:collapse;font-size:.92rem;margin:8px 0}.wog-refs th,.wog-refs td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid #e3e9e5}.wog-refs th{font-weight:600}
 .wog-two{margin-top:16px;padding:14px 18px;border-left:4px solid #2e7d5b;background:#fff}.wog-two p{margin:0 0 8px;max-width:none}.wog-two ul{margin:0 0 8px}
+@media(min-width:821px){.wog-fig{position:sticky;top:16px;align-self:start}}
+.wog-role{margin:0 0 14px;padding:12px 16px;background:#f5f8f6;border-radius:12px;font-size:.95rem}
 .wog-struct,.wog-levels{margin-top:16px;max-width:none}.wog-levels{padding:14px 18px;background:#f5f8f6;border-radius:12px}
 .wog-more ul{margin:0 0 10px;padding-left:20px}.wog-more li{margin-bottom:6px;max-width:none}
 @media(max-width:860px){.wog-grid,.wog-board{grid-template-columns:1fr}.wog-fig{order:-1}}
