@@ -556,3 +556,5 @@ body.presenting { font-size: 1.15rem; }
 .loop-steps ol{margin:0 0 6px;padding-left:1.3em}.loop-steps li{margin-bottom:6px}
 .eg-loop{display:inline-block;margin:6px 0;padding:8px 14px;background:#eaf6f9;border-radius:999px;font-weight:600;font-size:.95rem}
 .eg-loop span{margin-left:6px;font-size:1.15em}
+.pw-note{display:flex;align-items:center;gap:10px;margin:0 0 14px;padding:8px 14px;background:#fdecea;border-radius:12px;font-size:.95rem;width:fit-content;max-width:100%}
+.pw-dot{flex:none;width:26px;height:26px;border-radius:50%;background:#f4b2a1;display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-weight:600;font-size:.9rem}
