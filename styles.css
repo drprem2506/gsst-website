@@ -551,3 +551,8 @@ body.presenting { font-size: 1.15rem; }
 .gov-try .btn{flex:none;background:#1f5c40;color:#fff;border-radius:999px;padding:10px 20px;font-weight:600;text-decoration:none}
 @media(max-width:700px){.gov-try{flex-direction:column;align-items:flex-start}}
 .wog .page-intro .eyebrow a,.page-intro .eyebrow a{color:inherit}
+.loop-steps{margin-top:18px;padding:16px 20px;background:#fff;border:1px solid #dfe8e2;border-radius:14px}
+.loop-steps h4{margin:0 0 8px;font-size:1.05rem}
+.loop-steps ol{margin:0 0 6px;padding-left:1.3em}.loop-steps li{margin-bottom:6px}
+.eg-loop{display:inline-block;margin:6px 0;padding:8px 14px;background:#eaf6f9;border-radius:999px;font-weight:600;font-size:.95rem}
+.eg-loop span{margin-left:6px;font-size:1.15em}
