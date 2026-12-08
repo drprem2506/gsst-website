@@ -1,4 +1,4 @@
-/* GSST Thinking Smarter Health Check: everything runs in the visitor's browser. */
+/* GSST Thinking Smarter Check: everything runs in the visitor's browser. */
 (function () {
   "use strict";
 
@@ -302,7 +302,7 @@
         return "<li><span>" + esc(a.name) + "</span><span class=\"cmp\"><strong>" + fmt(a.score) + "</strong> you &middot; " +
                fmt(avg) + " average <em>(" + word + ")</em></span></li>";
       }).join("");
-      host.innerHTML = "<h3>How you compare</h3><p class=\"muted\">Average of " + d.n + " organisations that have taken the Health Check.</p>" +
+      host.innerHTML = "<h3>How you compare</h3><p class=\"muted\">Average of " + d.n + " organisations that have taken the Thinking Smarter Check.</p>" +
                        "<ul class=\"cmp-list\">" + rows + "</ul>";
       host.hidden = false;
     }).catch(function () {});
@@ -348,7 +348,7 @@
     var adv = ADVICE[lowest.id];
     var notes = toolNotes(r, lowest.id);
     var mail = "mailto:" + EMAIL + "?subject=" + encodeURIComponent("Enquiry: " + adv.service) +
-               "&body=" + encodeURIComponent("Hello GSST,\n\nI took the Thinking Smarter Health Check and would like to know more about " + adv.service + ".\n");
+               "&body=" + encodeURIComponent("Hello GSST,\n\nI took the Thinking Smarter Check and would like to know more about " + adv.service + ".\n");
 
     var bars = r.areas.map(function (a) {
       var tag = a.id === lowest.id ? "<span class=\"tag tag-low\">Lowest</span>" :
@@ -405,7 +405,7 @@
       "</div>" +
       "<div class=\"actions dash-foot no-print\">" +
         "<button type=\"button\" class=\"btn btn-ghost\" id=\"hc-print\">Print or save as PDF</button>" +
-        "<button type=\"button\" class=\"btn btn-ghost\" id=\"hc-retake\">Retake the Health Check</button>" +
+        "<button type=\"button\" class=\"btn btn-ghost\" id=\"hc-retake\">Retake the Thinking Smarter Check</button>" +
         "<a class=\"btn btn-ghost\" href=\"organisations.html#services\">See our services</a>" +
       "</div>" +
       "<p class=\"muted small\">" + (r.shared ? "Your anonymous answers were added to the Thinking Smarter community's shared learning. No name or contact details were collected." :

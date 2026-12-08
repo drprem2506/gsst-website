@@ -32,7 +32,7 @@
       <a href="organisations.html">Organisations</a>
       <a href="schools.html">Schools</a>
       <a href="model.html" aria-current="page">Our Model</a>
-      <a href="health-check.html">Health Check</a>
+      <a href="health-check.html">Thinking Smarter Check</a>
       <a href="people.html">Our People</a>
     </nav>
   </div>
@@ -242,7 +242,7 @@ function show(i) {
   h += "<h3>Signs you may notice</h3>" + list(s.signs);
   h += "<h3>Try this</h3>" + list(s.tryit);
   if (s.example) h += `<h3>Example</h3><p>${s.example}</p>`;
-  if (s.habit) h += `<h3>Practice</h3><p>${s.habit}. <a href="health-check.html">See how your organisation does in the Health Check</a></p>`;
+  if (s.habit) h += `<h3>Practice</h3><p>${s.habit}. <a href="health-check.html">See how your organisation does in the Thinking Smarter Check</a></p>`;
   h += `<p class="roots"><strong>Rooted in:</strong> ${s.roots}</p>`;
   const prev = i > 0 ? `<button data-go="${i - 1}">&larr; Back</button>` : "";
   const next = i < STEPS.length - 1 ? `<button class="primary" data-go="${i + 1}">Next: ${STEPS[i + 1].title} &rarr;</button>` : `<button class="primary" data-go="1">Back to the story: a new cycle &#8635;</button>`;
@@ -266,15 +266,15 @@ function show(i) {
       <a href="organisations.html">Organisations</a>
       <a href="schools.html">Schools</a>
       <a href="model.html">Our Model</a>
-      <a href="health-check.html">Health Check</a>
+      <a href="health-check.html">Thinking Smarter Check</a>
       <a href="people.html">Our People</a>
       <a href="feedback.html">Feedback</a>
       <a href="privacy.html">Privacy</a>
       <a href="mailto:globalsystemsthinking@gmail.com">globalsystemsthinking@gmail.com</a>
     </nav>
     <nav class="foot-tools" aria-label="Tools"><span>Tools:</span>
-      <a href="health-check.html">Health Check</a>
-      <a href="session.html">Team Health Check</a>
+      <a href="health-check.html">Thinking Smarter Check</a>
+      <a href="session.html">Thinking Smarter Team Check</a>
       <a href="pattern.html">Pattern explorer</a>
       <a href="simulation.html">Deadline simulation</a>
       <a href="optimising-wog.html">Optimising WOG</a>

@@ -32,7 +32,7 @@
       <a href="organisations.html">Organisations</a>
       <a href="schools.html">Schools</a>
       <a href="model.html" aria-current="page">Our Model</a>
-      <a href="health-check.html">Health Check</a>
+      <a href="health-check.html">Thinking Smarter Check</a>
       <a href="people.html">Our People</a>
     </nav>
   </div>
@@ -141,7 +141,7 @@ textarea { min-height:64px; resize:vertical; }
       </div>
       <div class="card" id="keep">
         <h2>4. Keep your record</h2>
-        <p class="help" style="font-size:15px;color:var(--ink)">Come back each week, month or test, add your latest figure to the end, and watch the pattern build. For a team, repeat the <a href="session.html">Team Health Check</a> every few months and track its scores here.</p>
+        <p class="help" style="font-size:15px;color:var(--ink)">Come back each week, month or test, add your latest figure to the end, and watch the pattern build. For a team, repeat the <a href="session.html">Thinking Smarter Team Check</a> every few months and track its scores here.</p>
         <div class="privacy"><strong>Your privacy</strong>
           <p>What you enter is saved only in this browser, on this device. GSST does not collect or track it, and nothing is sent to us.</p>
           <p>To keep a copy, or to use another device, download your figures and open the file there. Clearing your browser history may remove what is saved. On a shared computer, others using this browser could see it, so use <em>Clear my figures</em> when you are done.</p>
@@ -208,7 +208,7 @@ function labelCheck() {
   if (JUDGE.test(v) && !/\d|times|number|hours|each|per|%/i.test(v))
     h += "<p style='margin:0 0 6px'><strong>Turn it into something you can count.</strong> A label like this is a judgement, so it cannot go up or down. Try how often it happens, for example: times staff were belittled each week, people criticised in front of others each month, or requests to move teams.</p>";
   if (SENSITIVE.test(v))
-    h += "<p style='margin:0'><strong>Recording sensitive behaviour.</strong> Keep brief factual notes (date, what was said, who was present) and share them through a safe channel. In a team, an anonymous Team Health Check can show the pattern without singling anyone out. Your organisation's policies should guide anything formal.</p>";
+    h += "<p style='margin:0'><strong>Recording sensitive behaviour.</strong> Keep brief factual notes (date, what was said, who was present) and share them through a safe channel. In a team, an anonymous Thinking Smarter Team Check can show the pattern without singling anyone out. Your organisation's policies should guide anything formal.</p>";
   n.innerHTML = h; n.style.display = h ? "block" : "none";
 }
 $("what").addEventListener("input", labelCheck);
@@ -356,15 +356,15 @@ $("clear").addEventListener("click", () => {
       <a href="organisations.html">Organisations</a>
       <a href="schools.html">Schools</a>
       <a href="model.html">Our Model</a>
-      <a href="health-check.html">Health Check</a>
+      <a href="health-check.html">Thinking Smarter Check</a>
       <a href="people.html">Our People</a>
       <a href="feedback.html">Feedback</a>
       <a href="privacy.html">Privacy</a>
       <a href="mailto:globalsystemsthinking@gmail.com">globalsystemsthinking@gmail.com</a>
     </nav>
     <nav class="foot-tools" aria-label="Tools"><span>Tools:</span>
-      <a href="health-check.html">Health Check</a>
-      <a href="session.html">Team Health Check</a>
+      <a href="health-check.html">Thinking Smarter Check</a>
+      <a href="session.html">Thinking Smarter Team Check</a>
       <a href="pattern.html">Pattern explorer</a>
       <a href="simulation.html">Deadline simulation</a>
       <a href="optimising-wog.html">Optimising WOG</a>

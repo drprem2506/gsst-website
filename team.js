@@ -1,4 +1,4 @@
-/* GSST Team Health Check: participant page (team.html) and facilitator live screen (session.html). */
+/* GSST Thinking Smarter Team Check: participant page (team.html) and facilitator live screen (session.html). */
 (function () {
   "use strict";
 
