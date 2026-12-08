@@ -558,3 +558,11 @@ body.presenting { font-size: 1.15rem; }
 .eg-loop span{margin-left:6px;font-size:1.15em}
 .pw-note{display:flex;align-items:center;gap:10px;margin:0 0 14px;padding:8px 14px;background:#fdecea;border-radius:12px;font-size:.95rem;width:fit-content;max-width:100%}
 .pw-dot{flex:none;width:26px;height:26px;border-radius:50%;background:#f4b2a1;display:flex;align-items:center;justify-content:center;font-family:Oswald,sans-serif;font-weight:600;font-size:.9rem}
+.pw-note.s3{background:#e3f4f8}.pw-note.s3 .pw-dot{background:#9fd8e6}
+.page-intro .pw-note{margin-top:14px}
+.onpage{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-top:18px;font-size:.92rem}
+.onpage span{color:var(--muted);margin-right:4px}
+.onpage a{padding:4px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;text-decoration:none;color:var(--ink)}
+.onpage a:hover{border-color:var(--green-deep)}
+.site-footer .foot-tools{flex-basis:100%;font-size:.9rem}
+.site-footer .foot-tools span{font-weight:600}
