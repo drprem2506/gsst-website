@@ -566,3 +566,25 @@ body.presenting { font-size: 1.15rem; }
 .onpage a:hover{border-color:var(--green-deep)}
 .site-footer .foot-tools{flex-basis:100%;font-size:.9rem}
 .site-footer .foot-tools span{font-weight:600}
+.fb{margin:28px 0}
+.fb-box{background:#fff;border:1px solid var(--line);border-top:5px solid #9fd8e6;border-radius:16px;padding:20px 22px;max-width:46rem}
+.fb-box h3{margin:0 0 6px;font-family:Oswald,sans-serif;font-weight:500;text-transform:uppercase;font-size:1.3rem}
+.fb-intro{margin:0 0 12px}
+.fb-box fieldset{border:0;padding:0;margin:0 0 14px}
+.fb-box legend,.fb-q{font-weight:600;margin-bottom:8px;display:block}
+.fb-scale{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.fb-scale label,.fb-who label{cursor:pointer}
+.fb-scale input,.fb-who input{position:absolute;opacity:0;pointer-events:none}
+.fb-scale span{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;padding:8px 4px;border:1px solid var(--line);border-radius:10px;font-size:.8rem;line-height:1.2;height:100%;box-sizing:border-box}
+.fb-scale b{font-size:1.1rem}
+.fb-who{display:flex;flex-wrap:wrap;gap:6px}
+.fb-who span{display:inline-block;padding:6px 12px;border:1px solid var(--line);border-radius:999px;font-size:.9rem}
+.fb-scale input:checked+span,.fb-who input:checked+span{background:#e3f4f8;border-color:#3a95ad;font-weight:600}
+.fb-scale input:focus-visible+span,.fb-who input:focus-visible+span{outline:2px solid #3a95ad;outline-offset:2px}
+.fb-box textarea,.fb-box input[type=email]{width:100%;box-sizing:border-box;border:1px solid var(--line);border-radius:10px;padding:10px;font:inherit;margin-bottom:12px}
+.fb-contact{margin-bottom:8px}.fb-contact>label{display:flex;gap:8px;align-items:center;cursor:pointer}
+.fb-email{margin-top:10px}.fb-email label{font-weight:600;display:block;margin-bottom:4px}
+.fb-small{font-size:.85rem;color:var(--muted);margin:4px 0 12px}
+.fb-msg{margin-left:10px;color:#b23a2e;font-size:.9rem}
+.fb-done{border-top-color:#a6dcbc}
+@media(max-width:600px){.fb-scale{grid-template-columns:1fr}.fb-scale span{flex-direction:row;gap:10px;justify-content:flex-start;text-align:left}}
