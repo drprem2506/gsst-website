@@ -641,3 +641,6 @@ details.more-box[open]{padding-bottom:16px}
  .shorts-grid{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;max-width:none !important;gap:14px;padding-bottom:8px;-webkit-overflow-scrolling:touch}
  .shorts-grid>*{flex:0 0 78%;scroll-snap-align:center}
 }
+.nav a.nav-start{background:var(--green);color:#fff;padding:7px 16px;border-radius:999px}
+.nav a.nav-start:hover{background:var(--green-deep);color:#fff}
+.nav a.nav-start[aria-current="page"]{box-shadow:none;background:var(--green-deep);color:#fff}
