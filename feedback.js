@@ -34,7 +34,7 @@
       '<div class="fb-contact"><label><input type="checkbox" class="fb-c"> I would like GSST to contact me about my feedback.</label>' +
       '<div class="fb-email" hidden><label for="' + id + 'e">Email address</label><input id="' + id + 'e" type="email" maxlength="120" autocomplete="email">' +
       '<p class="fb-small">We will use it only to reply about your feedback, not for newsletters or promotions.</p></div></div>' +
-      '<p class="fb-small">No name is required. <a href="privacy.html#feedback">How we handle feedback</a></p>' +
+      '<p class="fb-small">No name is required. <a href="privacy.html#feedback">How we handle feedback</a> &middot; <a href="feedback.html#improved">See how your feedback shapes our tools</a></p>' +
       '<button type="submit" class="btn">Send feedback</button> <span class="fb-msg" role="status"></span>' +
       '</form>';
     var f = el.querySelector("form"), c = el.querySelector(".fb-c"), box = el.querySelector(".fb-email"), msg = el.querySelector(".fb-msg");
