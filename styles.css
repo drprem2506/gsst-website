@@ -592,3 +592,18 @@ body.presenting { font-size: 1.15rem; }
 .pw-why h3{margin:0 0 8px;font-size:1.1rem}
 .pw-why p{margin:0 0 8px;max-width:none}.pw-why ul{margin:0;padding-left:1.2em}.pw-why li{margin-bottom:6px}
 @media(max-width:480px){.nav{gap:6px 16px}.nav a{font-size:.95rem}}
+.pw-step ul li{display:flex;gap:8px;align-items:flex-start;margin:8px 0}
+.pw-i{flex:none;min-width:28px;padding:1px 6px;border-radius:6px;background:#fff;border:1px solid var(--c);font-family:Oswald,sans-serif;font-size:.85rem;text-align:center;line-height:1.5}
+.pw-step ul small{display:block;color:var(--muted);font-size:.85rem;line-height:1.35;font-weight:400}
+.hero-actions{margin-top:8px}
+.pw-btn{all:unset;display:block;cursor:pointer;width:100%;box-sizing:border-box}
+.pw-btn:focus-visible{outline:2px solid var(--green);outline-offset:4px;border-radius:8px}
+.pw-h{font-family:Oswald,sans-serif;font-weight:500;font-size:1.35rem;text-transform:uppercase;letter-spacing:.04em}
+.pw-d{display:block;margin:10px 0 8px}
+.pw-hint{margin:0 0 10px;color:var(--muted);font-size:.92rem}
+.pw-live .pw-step{transition:opacity .2s,transform .2s,box-shadow .2s}
+.pw-live .pw-step:not(.on){opacity:.55}
+.pw-live .pw-step:not(.on):hover{opacity:.85}
+.pw-live .pw-step.on{box-shadow:0 8px 24px rgba(0,0,0,.08);transform:translateY(-3px)}
+.pw-live .pw-step:not(.on) ul{display:none}
+.pw-live .pw-step:not(.on) .pw-btn::after{content:"See tools \2193";display:block;margin-top:4px;font-size:.85rem;font-weight:600;color:var(--green)}
