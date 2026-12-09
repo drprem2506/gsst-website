@@ -19,7 +19,7 @@
 <meta name="twitter:description" content="Five questions that take you from what happened to where one small change could make the biggest difference.">
 <meta name="twitter:image" content="https://globalsystemsthinking.org/assets/share/og-model.jpg">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="stylesheet" href="styles.css?v=20261209e">
+<link rel="stylesheet" href="styles.css?v=20261209f">
 <script src="share.js?v=20261124a" defer></script>
 <script src="feedback.js?v=20261209a" defer></script>
 </head>
@@ -113,12 +113,6 @@
 
 
 
-<section id="try-sim" style="padding-top:0">
-  <div class="wrap">
-    <div class="invite"><div class="stack"><span class="eyebrow">Try it</span><h2>See the model in action</h2><p>Lead a division that keeps missing its deadlines for four quarters. Before each decision, someone challenges your thinking. At the end, see the hidden loops your choices set off, through the five questions. Try it on your own, or with your team.</p></div><div class="actions"><a class="btn btn-primary" href="simulation.html">Play the deadline simulation</a></div></div>
-  </div>
-</section>
-
 <section id="fits" style="padding-top:0">
   <div class="wrap">
     <div class="fits">
@@ -126,7 +120,7 @@
       <p>The model sits at the centre of GSST's approach. Around it, two more parts each have one job.</p>
       <div class="fits-grid">
         <div class="fit"><span class="fit-k">How</span><h3>The five questions</h3><p>The model on this page: <strong>the story, the pattern, the structure, beliefs and purpose, and the small change.</strong> Use them on any problem or plan.</p></div>
-        <div class="fit"><span class="fit-k">What you build</span><h3>The four practices</h3><p>Questions 2 to 5 each build one thinking habit: <strong>notice patterns, see connections, question beliefs and test small changes.</strong></p></div>
+        <div class="fit"><span class="fit-k">What you build</span><h3>The four practices</h3><p>Questions 2 to 5 each build one thinking habit:</p><ul class="fit-map"><li>2 The pattern &rarr; <strong>Notice patterns</strong></li><li>3 The structure &rarr; <strong>See connections</strong></li><li>4 Beliefs and purpose &rarr; <strong>Question beliefs</strong></li><li>5 The small change &rarr; <strong>Test small changes</strong></li></ul></div>
         <div class="fit"><span class="fit-k">Where to go</span><h3>The Thinking Smarter Pathway</h3><p>The route through our tools, step by step: <strong>Check, See, Test, Change.</strong></p></div>
       </div>
       <ol class="fits-path">
@@ -138,6 +132,14 @@
     </div>
   </div>
 </section>
+
+<section id="try-sim" style="padding-top:0">
+  <div class="wrap">
+    <div class="invite"><div class="stack"><span class="eyebrow">Try it</span><h2>See the model in action</h2><p>Lead a division that keeps missing its deadlines for four quarters. Before each decision, someone challenges your thinking. At the end, see the hidden loops your choices set off, through the five questions. Try it on your own, or with your team.</p></div><div class="actions"><a class="btn btn-primary" href="simulation.html">Play the deadline simulation</a></div></div>
+  </div>
+</section>
+
+
 
 <section class="band" id="deeper">
   <div class="wrap">
@@ -235,6 +237,11 @@ STEPS.forEach((s, idx) => {
     tl.forEach((ln, j) => { const t = el("text", { x:x, y:y - 14 + j * 22, "text-anchor":"middle", class:"ntitle", fill:"#1d2925" }, g); t.textContent = ln; });
     const ql = s.sq;
     ql.forEach((ln, j) => { const t = el("text", { x:x, y:y + 14 + (tl.length - 1) * 22 + j * 17, "text-anchor":"middle", class:"nq" }, g); t.textContent = ln; });
+    if (s.habit) {
+      const py = y + 100, w = s.habit.length * 7.6 + 22;
+      el("rect", { x:x - w / 2, y:py - 15, width:w, height:24, rx:12, fill:"#ffffff", stroke:s.col, "stroke-width":2 }, g);
+      const pt = el("text", { x:x, y:py + 2, "text-anchor":"middle", "font-size":13, "font-weight":600, fill:"#1f5c40" }, g); pt.textContent = s.habit;
+    }
   }
   g.addEventListener("click", () => show(idx));
   g.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); show(idx); } });
