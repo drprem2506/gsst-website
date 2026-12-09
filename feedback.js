@@ -22,7 +22,7 @@
     el.innerHTML =
       '<form class="fb-box" novalidate>' +
       '<h3>Help us improve</h3>' +
-      '<p class="fb-intro">' + (general ? "Your feedback helps us develop more useful tools and resources for organisations, schools and individuals." : esc(PROMPTS[tool]) + " Your feedback helps us develop more useful tools and resources. It takes about a minute, and every question is optional.") + '</p>' +
+      '<p class="fb-intro">' + (general ? "Your feedback helps us develop more useful tools and resources for organisations, educational institutions and individuals." : esc(PROMPTS[tool]) + " Your feedback helps us develop more useful tools and resources. It takes about a minute, and every question is optional.") + '</p>' +
       '<fieldset><legend>1. How useful ' + (general ? "have you found our resources" : "was this resource") + '?</legend><div class="fb-scale">' +
       SCALE.map(function (s, i) { return '<label><input type="radio" name="' + id + 'u" value="' + (i + 1) + '"><span><b>' + (i + 1) + '</b>' + s + '</span></label>'; }).join("") +
       '</div></fieldset>' +

@@ -591,3 +591,4 @@ body.presenting { font-size: 1.15rem; }
 .pw-why{margin:26px 0 8px;padding:18px 22px;background:#fff;border:1px solid var(--line);border-left:5px solid #9fd8e6;border-radius:14px;max-width:52rem}
 .pw-why h3{margin:0 0 8px;font-size:1.1rem}
 .pw-why p{margin:0 0 8px;max-width:none}.pw-why ul{margin:0;padding-left:1.2em}.pw-why li{margin-bottom:6px}
+@media(max-width:480px){.nav{gap:6px 16px}.nav a{font-size:.95rem}}
