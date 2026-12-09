@@ -618,6 +618,6 @@ body.presenting { font-size: 1.15rem; }
 .fit-map{list-style:none;margin:6px 0 0;padding:0;font-size:.92rem}.fit-map li{margin:3px 0}
 .pw-why .pw-free{margin:14px 0 0;padding-top:12px;border-top:1px solid var(--line)}
 .pillars .pillar:nth-child(1){border-left-color:#ee6a4a}.pillars .pillar:nth-child(1) .pillar-icon{color:#ee6a4a}
-.pillars .pillar:nth-child(2){border-left-color:#f0a01e}.pillars .pillar:nth-child(2) .pillar-icon{color:#f0a01e}
+.pillars .pillar:nth-child(2){border-left-color:#d4840a}.pillars .pillar:nth-child(2) .pillar-icon{color:#d4840a}
 .pillars .pillar:nth-child(3){border-left-color:#1b9fc6}.pillars .pillar:nth-child(3) .pillar-icon{color:#1b9fc6}
 .pw-ref{display:inline-block;padding:0 6px;border:1px solid var(--line);border-radius:6px;background:#fff;font-family:Oswald,sans-serif;font-size:.8rem;line-height:1.5;vertical-align:1px}
