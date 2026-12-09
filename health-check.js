@@ -61,7 +61,7 @@
       tip: "Dashboards help most when they show trends over time rather than single figures." },
     { id: "mapping", name: "Process or systems mapping", helps: "Seeing cause and effect", areas: ["cause"],
       tip: "Maps help most when the people who do the work draw them together." },
-    { id: "scenarios", name: "Scenario planning", helps: "Preparing for changing conditions", areas: ["conditions"],
+    { id: "scenarios", name: "Strategic foresight or scenario planning", helps: "Preparing for changing conditions", areas: ["conditions"],
       tip: "Scenarios help most when they lead to early warning signs that you then watch." },
     { id: "pilots", name: "Pilots and small experiments", helps: "Testing beliefs safely", areas: ["beliefs", "conditions"],
       tip: "Pilots help most when you agree beforehand what result would change your mind." },
