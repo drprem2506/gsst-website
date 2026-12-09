@@ -19,7 +19,7 @@
 <meta name="twitter:description" content="Five questions that take you from what happened to where one small change could make the biggest difference.">
 <meta name="twitter:image" content="https://globalsystemsthinking.org/assets/share/og-model.jpg">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="stylesheet" href="styles.css?v=20261209g">
+<link rel="stylesheet" href="styles.css?v=20261209i">
 <script src="share.js?v=20261124a" defer></script>
 <script src="feedback.js?v=20261209a" defer></script>
 </head>
@@ -242,9 +242,10 @@ STEPS.forEach((s, idx) => {
     const ql = s.sq;
     ql.forEach((ln, j) => { const t = el("text", { x:x, y:y + 14 + (tl.length - 1) * 22 + j * 17, "text-anchor":"middle", class:"nq" }, g); t.textContent = ln; });
     if (s.habit) {
-      const py = y + 100, w = s.habit.length * 7.6 + 22;
-      el("rect", { x:x - w / 2, y:py - 15, width:w, height:24, rx:12, fill:"#ffffff", stroke:s.col, "stroke-width":2 }, g);
-      const pt = el("text", { x:x, y:py + 2, "text-anchor":"middle", "font-size":13, "font-weight":600, fill:"#1f5c40" }, g); pt.textContent = s.habit;
+      const side = s.n === 2 || s.n === 5;
+      const py = side ? y - 108 : y + 100, w = s.habit.length * 7.6 + 22, px = s.n === 2 ? x + 15 : s.n === 5 ? x - 20 : x;
+      el("rect", { x:px - w / 2, y:py - 15, width:w, height:24, rx:12, fill:"#ffffff", stroke:s.col, "stroke-width":2 }, g);
+      const pt = el("text", { x:px, y:py + 2, "text-anchor":"middle", "font-size":13, "font-weight":600, fill:"#1f5c40" }, g); pt.textContent = s.habit;
     }
   }
   g.addEventListener("click", () => show(idx));
@@ -295,7 +296,7 @@ function show(i) {
       <a href="mailto:globalsystemsthinking@gmail.com">globalsystemsthinking@gmail.com</a>
     </nav>
     <nav class="foot-tools" aria-label="Tools"><span>Tools:</span>
-      <a href="health-check.html">Thinking Smarter Check</a>
+      <a href="health-check.html">Thinking Smarter Individual Check</a>
       <a href="session.html">Thinking Smarter Team Check</a>
       <a href="pattern.html">Pattern explorer</a>
       <a href="simulation.html">Deadline simulation</a>
