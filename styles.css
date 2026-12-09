@@ -606,4 +606,4 @@ body.presenting { font-size: 1.15rem; }
 .pw-live .pw-step:not(.on):hover{opacity:.85}
 .pw-live .pw-step.on{box-shadow:0 8px 24px rgba(0,0,0,.08);transform:translateY(-3px)}
 .pw-live .pw-step:not(.on) ul{display:none}
-.pw-live .pw-step:not(.on) .pw-btn::after{content:"See tools \2193";display:block;margin-top:4px;font-size:.85rem;font-weight:600;color:var(--green)}
+.pw-live .pw-step:not(.on) .pw-btn::after{content:attr(data-more);display:block;margin-top:4px;font-size:.85rem;font-weight:600;color:var(--green)}
