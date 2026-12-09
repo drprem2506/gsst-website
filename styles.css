@@ -607,3 +607,11 @@ body.presenting { font-size: 1.15rem; }
 .pw-live .pw-step.on{box-shadow:0 8px 24px rgba(0,0,0,.08);transform:translateY(-3px)}
 .pw-live .pw-step:not(.on) ul{display:none}
 .pw-live .pw-step:not(.on) .pw-btn::after{content:attr(data-more);display:block;margin-top:4px;font-size:.85rem;font-weight:600;color:var(--green)}
+.fits{background:#fff;border:1px solid var(--line);border-top:5px solid var(--green);border-radius:16px;padding:24px 26px}
+.fits h2{margin:0 0 6px}.fits>p{margin:0 0 16px}
+.fits-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:18px}
+.fit{background:var(--tint);border-radius:12px;padding:14px 16px}
+.fit-k{font-family:Oswald,sans-serif;text-transform:uppercase;letter-spacing:.08em;font-size:.8rem;color:var(--green)}
+.fit h3{margin:4px 0 6px;font-size:1.1rem}.fit p{margin:0;font-size:.95rem;max-width:none}
+.fits-path{margin:0;padding-left:1.2em}.fits-path li{margin:6px 0}
+@media(max-width:820px){.fits-grid{grid-template-columns:1fr}}
