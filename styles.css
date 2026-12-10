@@ -645,3 +645,9 @@ details.more-box[open]{padding-bottom:16px}
 .nav a.nav-start:hover{background:var(--green-deep);color:#fff}
 .nav a.nav-start[aria-current="page"]{box-shadow:none;background:var(--green-deep);color:#fff}
 .pw-all .pw-btn{cursor:default}
+.ss-check{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px 24px;margin:18px 0 0}
+.ss-check h2{font-size:1.3rem;margin:0 0 10px}
+.checklist{list-style:none;margin:0;padding:0}.checklist li{position:relative;padding-left:32px;margin:8px 0}
+.checklist li::before{content:"\2713";position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:6px;background:var(--tint);color:var(--green);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.85rem}
+.runsteps{counter-reset:rs;list-style:none;margin:0 0 14px;padding:0}.runsteps li{counter-increment:rs;position:relative;padding-left:38px;margin:10px 0}
+.runsteps li::before{content:counter(rs);position:absolute;left:0;top:-1px;width:26px;height:26px;border-radius:50%;background:var(--green);color:#fff;font-family:Oswald,sans-serif;display:flex;align-items:center;justify-content:center;font-size:.9rem}

@@ -19,7 +19,7 @@
 <meta name="twitter:description" content="Run a free, anonymous Thinking Smarter Team Check: your team answers on their phones and you see the combined results live.">
 <meta name="twitter:image" content="https://globalsystemsthinking.org/assets/share/og-team.jpg">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="stylesheet" href="styles.css?v=20261209o">
+<link rel="stylesheet" href="styles.css?v=20261210a">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
 <script src="team.js?v=20261208a" defer></script>
 <script src="share.js?v=20261124a" defer></script>
@@ -48,11 +48,28 @@
     <p class="pw-note"><span class="pw-dot">1</span><span><strong>Step 1 of the Thinking Smarter Pathway.</strong> Check your thinking first, then <a href="index.html#pathway">see, test and change</a>.</span></p>
     <p class="lead">See how your team thinks together, and talk about it. Everyone answers anonymously on their phone; you see the combined results.</p>
     <p>Use it live in your own workshops, or in an informal team session such as a team meeting or a coffee catch-up. You run it yourself; no facilitator or sign-up is required.</p>
-    <ol class="steps">
-      <li><span class="step-n">1</span><div><h3>Start a session</h3><p>Click the button below. You get a session code and a QR code.</p></div></li>
-      <li><span class="step-n">2</span><div><h3>Invite your team</h3><p>In a room, put this page on the screen so people can scan the QR code. Online, copy the invite and paste it into your chat or email.</p></div></li>
-      <li><span class="step-n">3</span><div><h3>Discuss the results</h3><p>Once at least three people have answered (about 4 minutes), click Show results. Discussion questions appear with them.</p></div></li>
-    </ol>
+    <div class="ss-check">
+      <h2>Before you begin: a quick checklist</h2>
+      <ul class="checklist">
+        <li><strong>People:</strong> at least 3, so results can show, and up to about 30. For a larger group, run a separate session for each team.</li>
+        <li><strong>Phones:</strong> each person needs a mobile phone, or a laptop, with internet access.</li>
+        <li><strong>A shared screen:</strong> the person running the session needs a laptop connected to a screen or projector that everyone can see. Online, share your screen.</li>
+        <li><strong>Time:</strong> about 15 minutes: 4 to answer and about 10 to discuss.</li>
+      </ul>
+    </div>
+    <div class="ss-check">
+      <h2>How to run it, step by step</h2>
+      <ol class="runsteps">
+        <li>Open this page on the shared screen.</li>
+        <li>Click <strong>Start a session</strong>. A session code and a QR code appear on the screen.</li>
+        <li>Ask everyone to scan the QR code with their phone camera, or open the link and enter the code. Online, click <strong>Copy invite</strong> and paste it into your chat or email.</li>
+        <li>Everyone answers 16 short statements on their own phone. It takes about 4 minutes, and answers are anonymous. The number of responses on the screen goes up as people finish.</li>
+        <li>When everyone has answered, or at least 3 people, click <strong>Show results</strong>.</li>
+        <li>Talk through the results using the questions that appear, and agree one small step to try in the next month.</li>
+        <li>Click <strong>Print or save as PDF</strong> to keep the results, then <strong>End session</strong>.</li>
+      </ol>
+      <div class="actions"><button type="button" class="btn btn-primary" onclick="document.getElementById('ss-new').click()">Start a session</button></div>
+    </div>
     <div class="ss-why">
       <h2>Why do it as a team?</h2>
       <div class="tiles three">
@@ -64,10 +81,6 @@
         <article class="tile"><h3>Track progress</h3><p>Run it again in a few months with the same team to see what has changed.</p></article>
       </div>
       <p class="muted small" style="margin-top:14px">Research on team learning shows that teams learn and perform better when people feel safe to speak up and reflect together.</p>
-    </div>
-    <div class="card ss-tips">
-      <h3>For managers caught in the middle</h3>
-      <p>Many managers sit between senior leaders&rsquo; expectations and the learning priorities of newer colleagues, often with bigger teams and little preparation for the role. Research suggests the differences between generations at work are smaller than often assumed; the bigger gaps tend to be in expectations, experience and how work is organised. A Thinking Smarter Team Check shows where views in a team differ, so the conversation can move from &ldquo;them and us&rdquo; to what in the way the team works keeps causing friction.</p>
     </div>
     <div class="card ss-tips">
       <h3>Before you start: three ground rules</h3>
@@ -88,7 +101,10 @@
       </ol>
       <p class="muted small">The results also suggest three ideas to try for your team's lowest area.</p>
     </div>
-    <p class="muted">For more than 30 people, run a separate session for each team.</p>
+    <div class="card ss-tips">
+      <h3>For managers caught in the middle</h3>
+      <p>Many managers sit between senior leaders&rsquo; expectations and the learning priorities of newer colleagues, often with bigger teams and little preparation for the role. Research suggests the differences between generations at work are smaller than often assumed; the bigger gaps tend to be in expectations, experience and how work is organised. A Thinking Smarter Team Check shows where views in a team differ, so the conversation can move from &ldquo;them and us&rdquo; to what in the way the team works keeps causing friction.</p>
+    </div>
     <div class="actions"><button type="button" class="btn btn-primary" id="ss-new">Start a session</button></div>
     <form id="ss-open-form" class="join-card" style="margin-top:12px">
       <label for="ss-existing"><strong>Already started? Reopen your session</strong></label>
