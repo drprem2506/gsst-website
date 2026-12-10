@@ -81,7 +81,7 @@
       tips: ["Pick one recurring problem and chart how often it has happened over the past year.",
              "Review trends quarterly, not only monthly results.",
              "Ask “when did this happen before?” at the start of problem-solving meetings."],
-      service: "Brown Bag Talk", why: "to build awareness of patterns across a team" },
+      service: "Consulting and Facilitation", why: "to help your team trace the patterns behind recurring problems" },
     cause: {
       tips: ["Map how one recent decision affected other teams.",
              "Ask “and then what?” three times before agreeing a fix.",
