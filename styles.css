@@ -658,4 +658,15 @@ details.more-box[open]{padding-bottom:16px}
 .speak-card{margin-top:28px}
 .speak-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px}
 .speak-cta span{font-size:.92rem;opacity:.8}
-@media(max-width:760px){
+/* GSST brand strip on the shared Team Check screen */
+.ss-brand { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; margin: 36px auto 0; padding: 12px 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; max-width: 1100px; }
+.ss-brand img { height: 30px; width: auto; }
+.ss-brand-date { display: none; margin-left: auto; }
+body.presenting { padding-bottom: 64px; }
+body.presenting .ss-brand { position: fixed; left: 0; right: 0; bottom: 0; margin: 0; max-width: none; background: #fff; z-index: 20; box-shadow: 0 -2px 8px rgba(0,0,0,.05); }
+.by-line { color: var(--muted); font-size: 0.95rem; margin-top: -4px; }
+@media print {
+  body.presenting { padding-bottom: 0; }
+  body.presenting .ss-brand { position: static; box-shadow: none; }
+  .ss-brand-date { display: inline; }
+}
