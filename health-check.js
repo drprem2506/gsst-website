@@ -305,7 +305,12 @@
       host.innerHTML = "<h3>How you compare</h3><p class=\"muted\">Average of " + d.n + " organisations that have taken the Thinking Smarter Check.</p>" +
                        "<ul class=\"cmp-list\">" + rows + "</ul>";
       host.hidden = false;
-    }).catch(function () {});
+    }).catch(function () {
+      var host = document.getElementById("hc-compare");
+      if (!host) return;
+      host.innerHTML = "<p class=\"muted\">The comparison with other organisations could not load. This may be due to a VPN or content blocker. Try turning it off and reloading the page. Your own results above are complete.</p>";
+      host.hidden = false;
+    });
   }
 
   /* ---------- dashboard ---------- */

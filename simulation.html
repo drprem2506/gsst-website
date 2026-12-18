@@ -331,6 +331,12 @@ S = newState(); render();
 }
 </script>
 
+<script>
+setTimeout(function () {
+  var v = document.getElementById("v-budget"), c = document.getElementById("card");
+  if (v && c && !v.textContent) c.innerHTML = '<p><strong>If the simulation does not load on this device, it may be due to a VPN or content blocker.</strong> Try turning it off and reloading the page. If it still does not load, please try another browser or device.</p>';
+}, 3000);
+</script>
 </main>
 <footer class="site-footer">
   <div class="wrap">

@@ -113,12 +113,27 @@
       var payload = { type: "team", session: code, answers: answers, recurring: $("tm-recurring").value.trim() };
       $("tm-send").disabled = true;
       try {
-        fetch(ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" },
-                          body: JSON.stringify(payload), keepalive: true }).catch(function () {});
+        sendAnswers(payload);
       } catch (err) { /* nothing more we can do */ }
       store("gsst-team-done-" + code, "1");
       showThanks(answers);
     });
+
+    function sendAnswers(payload) {
+      fetch(ENDPOINT, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain" },
+                        body: JSON.stringify(payload), keepalive: true }).catch(function () {
+        var box = $("tm-sendfail");
+        var h = document.querySelector("#tm-thanks h2"); if (h) h.textContent = "Thank you.";
+        if (!box) {
+          box = document.createElement("div");
+          box.id = "tm-sendfail"; box.className = "card"; box.setAttribute("role", "alert");
+          box.style.cssText = "max-width:640px;border-color:#c0392b";
+          $("tm-mine").parentNode.insertBefore(box, $("tm-mine"));
+        }
+        box.innerHTML = "<p><strong>Your answers may not have reached the team screen.</strong> This can be due to a VPN or content blocker. Try turning it off, then press Send again.</p><button type=\"button\" class=\"btn\" id=\"tm-resend\">Send again</button>";
+        $("tm-resend").onclick = function () { box.innerHTML = "<p class=\"muted\">Sending…</p>"; sendAnswers(payload); setTimeout(function () { if ($("tm-sendfail") && /Sending/.test(box.textContent)) box.remove(); }, 4000); };
+      });
+    }
 
     function showThanks(answers) {
       $("tm-form-wrap").hidden = true;
@@ -194,7 +209,7 @@
           if (showing && ready) maybeDraw(d);
           $("ss-status").textContent = "Updated " + new Date().toLocaleTimeString([], { hour: "2-digit", minute: "2-digit", second: "2-digit" });
         })
-        .catch(function () { $("ss-status").textContent = "Cannot reach the results right now. Retrying…"; });
+        .catch(function () { $("ss-status").textContent = "Cannot reach the results right now. Retrying… This may be due to a VPN or content blocker. Try turning it off and reloading the page."; });
     }
 
     function showResults(on) {
