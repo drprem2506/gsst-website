@@ -672,3 +672,5 @@ body.presenting .ss-brand { position: fixed; left: 0; right: 0; bottom: 0; margi
   body.presenting .ss-brand { position: static; box-shadow: none; }
   .ss-brand-date { display: inline; }
 }
+
+.fb-tag { margin: 16px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 0.95rem; color: var(--ink, #1d2925); }
