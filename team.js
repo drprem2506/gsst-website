@@ -240,10 +240,10 @@
       $("ss-discuss").innerHTML =
         "<ol class=\"prompts\">" +
         "<li><strong>Where our views differ most:</strong> why might people see these statements so differently? What does each side notice that the other might not?</li>" +
-        "<li><strong>Our lowest area, " + esc(lowArea.name.toLowerCase()) + ":</strong> where do we see this in our day-to-day work?</li>" +
+        "<li><strong>Our lowest area (" + esc(lowArea.name) + "):</strong> where do we see this in our day-to-day work?</li>" +
         "<li><strong>What keeps coming back:</strong> pick one. When did it happen before, and what usually comes just before it?</li>" +
         "<li><strong>One step:</strong> what is one small thing we will try in the next month?</li></ol>" +
-        "<p class=\"muted\">Ideas to try for " + esc(lowArea.name.toLowerCase()) + ":</p><ul class=\"tips\">" +
+        "<p class=\"muted\">Ideas to try for " + esc(lowArea.name) + ":</p><ul class=\"tips\">" +
         ADVICE[lowArea.id].map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>";
 
       var rec = d.recurring || [];
