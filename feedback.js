@@ -6,6 +6,7 @@
     pattern: "Did this help you see where a recurring problem could be heading?",
     sim: "Did this change how you think about managing deadlines?",
     wog: "Did this help you see the value of whole-of-government thinking?",
+    team: "Did this help your team see where its views differ and what to work on next?",
     general: "What would make GSST's resources more useful to you?"
   };
   var SCALE = ["Not useful", "Slightly useful", "Moderately useful", "Very useful", "Extremely useful"];
