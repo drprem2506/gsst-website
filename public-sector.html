@@ -36,6 +36,8 @@
 .ac-k:hover .ac-flow,.ac-k:focus-visible .ac-flow,.ac-k.on .ac-flow{stroke:#2f7d55}
 .ac-k:hover .ac-link,.ac-k:focus-visible .ac-link,.ac-k.on .ac-link{stroke:#2f7d55;stroke-width:3}
 .ac-k:hover .ac-infl,.ac-k:focus-visible .ac-infl,.ac-k.on .ac-infl{stroke-width:2.6}
+.ac-steps{margin:6px 0 6px;padding-left:1.3em}
+.ac-steps li{margin:2px 0}
 .ac-how{margin-top:14px;padding:12px 16px;border:1px solid #d7e2dc;border-radius:10px;background:#fafcfb}
 .ac-how-h{margin:0 0 6px}
 .ac-how ol{margin:0;padding-left:1.3em}
@@ -122,7 +124,8 @@
     </div>
     <div class="card" id="ageing-chain" style="margin-top:24px">
       <h3>A system everyone experiences</h3>
-      <p>Every population is a stock, filled by births, drained by deaths, and changed by people moving in and out. A birth today shapes the workforce a generation later, so changes take decades to show, and quick fixes are often judged too early.</p>
+      <p><strong>The Population Flow</strong> is a simple systems map of how a population changes over time. Every population is a stock, filled by births, drained by deaths, and changed by people moving in and out. A birth today shapes the workforce a generation later, so changes take decades to show, and quick fixes are often judged too early.</p>
+      <p>This is a simplified picture. Many other causes and effects, such as health, the economy and public policy, also shape these flows, and they differ from place to place.</p>
       <div class="ac-how">
         <p class="ac-how-h"><strong>How to explore</strong></p>
         <ol>
@@ -132,7 +135,7 @@
           <li><strong>Make a choice.</strong> At working life, choose whether they have children, then use <em>See the other answer</em> to compare.</li>
         </ol>
       </div>
-      <figure style="margin:16px 0 0;overflow-x:auto"><svg id="ac-svg" class="ac-pre" viewBox="0 40 760 350" role="group" aria-label="The ageing chain, with births, deaths and migration. Select a stock, a flow or a loop to learn more." style="width:100%;min-width:620px;height:auto;display:block">
+      <figure style="margin:16px 0 0;overflow-x:auto"><svg id="ac-svg" class="ac-pre" viewBox="0 40 760 350" role="group" aria-label="The Population Flow: the ageing chain, with births, deaths and migration. Select a stock, a flow or a loop to learn more." style="width:100%;min-width:620px;height:auto;display:block">
 <defs><marker id="dg-flow" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9893"/></marker><marker id="dg-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5d6b66"/></marker><marker id="dg-ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2f7d55"/></marker></defs>
 <g class="ac-k ac-seq" style="--i:0" data-k="births" tabindex="0" role="button" aria-label="Births"><rect class="ac-hit" x="16" y="134" width="72" height="54"/><path class="ac-flow ac-draw" pathLength="1" d="M24 150H84" marker-end="url(#dg-flow)"/><text x="24" y="178" font-size="13" fill="#3b4a44">Births</text></g>
 <g class="ac-k ac-seq" style="--i:2" data-k="grow" tabindex="0" role="button" aria-label="Growing up, a generation"><rect class="ac-hit" x="240" y="134" width="64" height="74"/><path class="ac-flow ac-draw" pathLength="1" d="M240 150H300" marker-end="url(#dg-flow)"/><path class="ac-bars" d="M264 141V159M272 141V159"/><text x="270" y="200" text-anchor="middle" font-size="12" fill="#6b7a74">a generation</text></g>
@@ -202,8 +205,8 @@
     grow:["Growing up, a delay of a generation","A change in births today does not reach the workforce for about two decades. Judge a policy on births by its first few years, and you judge it too early."],
     age:["Ageing, a delay of decades","Working-age adults move into older age over decades. Today's older population reflects births of many decades ago, which is why it changes so slowly."],
     deaths:["Deaths, the outflow","As people live longer, fewer leave the stock of older people each year, so the stock grows even if births do not change."],
-    r:["The reinforcing loop (R)","More working-age adults means more potential parents and more births, which in time means more working-age adults. The loop runs in reverse too: fewer births today means fewer parents a generation later."],
-    b:["The balancing loop (B)","The more older people there are, the more deaths there will be. This loop limits the stock of older people, but longer lives weaken it."],
+    r:["The reinforcing loop (R)","A reinforcing loop is one where a change produces more of the same change.<ul class='ac-steps'><li>More working-age adults means more potential parents.</li><li>More parents means more births.</li><li>More births means, a generation later, more working-age adults.</li></ul>The loop also runs in reverse: fewer births today means fewer parents a generation later."],
+    b:["The balancing loop (B)","A balancing loop is one where a change produces a response that counteracts it.<ul class='ac-steps'><li>Births increase the population.</li><li>A larger population eventually contributes to more deaths.</li><li>Deaths reduce the population.</li></ul>In the diagram, the more older people there are, the more deaths there will be. Longer lives slow this loop, which is why the stock of older people grows."],
     migrate:["Migration, flows in and out","People also move into and out of a population, mostly of working age. Migration changes the working-age stock straight away, without the delay of a generation. How much migration there should be is a choice each society debates."],
     shape:["What shapes the flow of births?","These influences sit in beliefs, such as what a good life or a family looks like, and in structures, such as housing, the cost of living, and work and care. Which matter most, and how they connect, is something to test with data in each setting."]
   };
