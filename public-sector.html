@@ -44,6 +44,12 @@
 #ac-svg.ac-go .ac-seq{opacity:1;transition:opacity .35s ease calc(var(--i)*.45s)}
 #ac-svg.ac-go .ac-draw{stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset .6s ease calc(var(--i)*.45s)}
 @media (prefers-reduced-motion: reduce){#ac-svg.ac-pre .ac-seq{opacity:1}#ac-svg.ac-pre .ac-draw{stroke-dashoffset:0}.ac-dots{display:none}}
+.ac-k.ac-trail .ac-stock{fill:#eef7f1;stroke:#9fcbb0}
+.ac-k.ac-trail .ac-flow{stroke:#9fcbb0}
+.ac-k.ac-trail .ac-link{stroke:#9fcbb0}
+.ac-k.ac-gen .ac-stock{fill:#cdebd8;stroke:#2f7d55;stroke-width:3}
+.ac-k.ac-gen .ac-flow{stroke:#2f7d55}
+.ac-k.ac-gen .ac-link{stroke:#2f7d55;stroke-width:3.5}
 </style>
 </head>
 <body id="top">
@@ -133,6 +139,7 @@
 <text x="380" y="360" font-size="11" fill="#6b7a74">&#169; 2026 GSST</text>
 </svg></figure>
       <div id="ac-info" class="ac-info" aria-live="polite"><strong>Explore the system.</strong> Select a stock, a flow or a loop to see what it means.</div>
+      <p style="margin-top:12px"><button type="button" class="btn" id="ac-follow">Follow a generation</button></p>
       <p class="muted small" style="margin-top:12px">The same pattern touches individuals, families, organisations, communities and nations. Which of these influences matters most, and how they connect, is something to test with data in each setting.</p>
     </div>
 
@@ -182,6 +189,33 @@
     ks[i].addEventListener("click",function(){pick(this);});
     ks[i].addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(this);}});
   }
+  var STEPS=[
+    ["births","Born.","A new person joins the system as one of the year's births."],
+    ["children","Childhood.","For about two decades, they are part of the stock of children."],
+    ["grow","Growing up.","The first delay: around 20 years pass before they join the workforce."],
+    ["working","Working life.","They build a career, and many also care for children and ageing parents."],
+    ["r","The next generation.","Some have children of their own. Their births start the cycle again: the reinforcing loop."],
+    ["age","Growing older.","The second delay: decades of working life before older age."],
+    ["older","Older age.","They join a stock that grows as people live longer."],
+    ["deaths","The end of the journey.","One life spans most of a century in this diagram, which is why a change in births takes so long to show."]
+  ];
+  var follow=document.getElementById("ac-follow"), timer=null;
+  function byKey(k){return document.querySelector('#ac-svg .ac-k[data-k="'+k+'"]');}
+  function clearGen(){for(var i=0;i<ks.length;i++){ks[i].classList.remove("ac-gen","ac-trail");}}
+  function stopGen(){if(timer){clearTimeout(timer);timer=null;}follow.disabled=false;}
+  function runGen(n){
+    if(n>=STEPS.length){stopGen();follow.textContent="Follow again";return;}
+    if(n>0){var prev=byKey(STEPS[n-1][0]);prev.classList.remove("ac-gen");prev.classList.add("ac-trail");}
+    byKey(STEPS[n][0]).classList.add("ac-gen");
+    info.innerHTML="<strong>"+STEPS[n][1]+"</strong> "+STEPS[n][2];
+    timer=setTimeout(function(){runGen(n+1);},n===STEPS.length-1?0:2600);
+  }
+  follow.addEventListener("click",function(){
+    stopGen();clearGen();
+    for(var i=0;i<ks.length;i++){ks[i].classList.remove("on");ks[i].setAttribute("aria-pressed","false");}
+    follow.disabled=true;runGen(0);
+  });
+  for(var j=0;j<ks.length;j++){ks[j].addEventListener("click",function(){stopGen();clearGen();});}
   var svg=document.getElementById("ac-svg");
   var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   function play(){svg.classList.add("ac-go");setTimeout(function(){svg.classList.remove("ac-pre","ac-go");svg.classList.add("ac-live");},10*450+700);}
