@@ -37,6 +37,13 @@
 .ac-k:hover .ac-link,.ac-k:focus-visible .ac-link,.ac-k.on .ac-link{stroke:#2f7d55;stroke-width:3}
 .ac-k:hover .ac-infl,.ac-k:focus-visible .ac-infl,.ac-k.on .ac-infl{stroke-width:2.6}
 .ac-info{margin-top:12px;padding:12px 16px;border-left:4px solid #2f7d55;background:#f3f8f5;border-radius:8px;min-height:3.2em}
+.ac-dots{opacity:0;pointer-events:none;transition:opacity .6s}
+#ac-svg.ac-live .ac-dots{opacity:1}
+#ac-svg.ac-pre .ac-seq{opacity:0}
+#ac-svg.ac-pre .ac-draw{stroke-dasharray:1;stroke-dashoffset:1}
+#ac-svg.ac-go .ac-seq{opacity:1;transition:opacity .35s ease calc(var(--i)*.45s)}
+#ac-svg.ac-go .ac-draw{stroke-dasharray:1;stroke-dashoffset:0;transition:stroke-dashoffset .6s ease calc(var(--i)*.45s)}
+@media (prefers-reduced-motion: reduce){#ac-svg.ac-pre .ac-seq{opacity:1}#ac-svg.ac-pre .ac-draw{stroke-dashoffset:0}.ac-dots{display:none}}
 </style>
 </head>
 <body id="top">
@@ -98,18 +105,30 @@
     <div class="card" id="ageing-chain" style="margin-top:24px">
       <h3>A system everyone experiences</h3>
       <p>Every population is a stock, filled by births and drained by deaths. A birth today shapes the workforce a generation later, so changes take decades to show, and quick fixes are often judged too early.</p>
-      <figure style="margin:16px 0 0;overflow-x:auto"><svg id="ac-svg" viewBox="0 40 760 350" role="group" aria-label="The ageing chain. Select a stock, a flow or a loop to learn more." style="width:100%;min-width:620px;height:auto;display:block">
+      <figure style="margin:16px 0 0;overflow-x:auto"><svg id="ac-svg" class="ac-pre" viewBox="0 40 760 350" role="group" aria-label="The ageing chain. Select a stock, a flow or a loop to learn more." style="width:100%;min-width:620px;height:auto;display:block">
 <defs><marker id="dg-flow" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9893"/></marker><marker id="dg-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5d6b66"/></marker><marker id="dg-ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2f7d55"/></marker></defs>
-<g class="ac-k" data-k="births" tabindex="0" role="button" aria-label="Births"><rect class="ac-hit" x="16" y="134" width="72" height="54"/><path class="ac-flow" d="M24 150H84" marker-end="url(#dg-flow)"/><text x="24" y="178" font-size="13" fill="#3b4a44">Births</text></g>
-<g class="ac-k" data-k="grow" tabindex="0" role="button" aria-label="Growing up, a generation"><rect class="ac-hit" x="240" y="134" width="64" height="74"/><path class="ac-flow" d="M240 150H300" marker-end="url(#dg-flow)"/><path class="ac-bars" d="M264 141V159M272 141V159"/><text x="270" y="200" text-anchor="middle" font-size="12" fill="#6b7a74">a generation</text></g>
-<g class="ac-k" data-k="age" tabindex="0" role="button" aria-label="Ageing, over decades"><rect class="ac-hit" x="476" y="134" width="64" height="74"/><path class="ac-flow" d="M476 150H536" marker-end="url(#dg-flow)"/><path class="ac-bars" d="M500 141V159M508 141V159"/><text x="506" y="200" text-anchor="middle" font-size="12" fill="#6b7a74">decades</text></g>
-<g class="ac-k" data-k="deaths" tabindex="0" role="button" aria-label="Deaths"><rect class="ac-hit" x="692" y="134" width="60" height="54"/><path class="ac-flow" d="M692 150H744" marker-end="url(#dg-flow)"/><text x="718" y="178" text-anchor="middle" font-size="13" fill="#3b4a44">Deaths</text></g>
-<g class="ac-k" data-k="children" tabindex="0" role="button" aria-label="Children, a stock"><rect class="ac-stock" x="90" y="118" width="150" height="64" rx="10"/><text x="165" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2925">Children</text></g>
-<g class="ac-k" data-k="working" tabindex="0" role="button" aria-label="Working-age adults, a stock"><rect class="ac-stock" x="306" y="118" width="170" height="64" rx="10"/><text x="391" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2925">Working-age adults</text></g>
-<g class="ac-k" data-k="older" tabindex="0" role="button" aria-label="Older people, a stock"><rect class="ac-stock" x="542" y="118" width="150" height="64" rx="10"/><text x="617" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2925">Older people</text></g>
-<g class="ac-k" data-k="r" tabindex="0" role="button" aria-label="Reinforcing loop: more parents, more births"><path class="ac-hitline" d="M391 116C391 62 54 62 54 140"/><path class="ac-link" d="M391 116C391 62 54 62 54 140" marker-end="url(#dg-ah)"/><text x="222" y="62" text-anchor="middle" font-size="12.5" font-style="italic" fill="#6b7a74">more parents, more births</text><text x="222" y="104" text-anchor="middle" font-family="Oswald,sans-serif" font-size="24" fill="#c0392b">R</text></g>
-<g class="ac-k" data-k="b" tabindex="0" role="button" aria-label="Balancing loop: more older people, more deaths"><path class="ac-hitline" d="M617 184C617 222 718 222 718 184"/><path class="ac-link" d="M617 184C617 222 718 222 718 184" marker-end="url(#dg-ah)"/><text x="668" y="214" text-anchor="middle" font-family="Oswald,sans-serif" font-size="20" fill="#2f7d55">B</text><text x="668" y="244" text-anchor="middle" font-size="12.5" font-style="italic" fill="#6b7a74">more older people, more deaths</text></g>
-<g class="ac-k" data-k="shape" tabindex="0" role="button" aria-label="What shapes the flow of births?"><rect class="ac-infl" x="24" y="262" width="330" height="122" rx="10"/><text x="40" y="288" font-size="13.5" font-weight="600" fill="#1d2925">What shapes the flow of births?</text><text font-size="13" fill="#3b4a44"><tspan x="40" y="311">Marrying later, or not at all</tspan><tspan x="40" y="331">Cost of living and housing</tspan><tspan x="40" y="351">Work and care demands</tspan><tspan x="40" y="371">Beliefs about family and careers</tspan></text><path d="M60 260L54 188" fill="none" stroke="#2f7d55" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#dg-ag)"/></g>
+<g class="ac-k ac-seq" style="--i:0" data-k="births" tabindex="0" role="button" aria-label="Births"><rect class="ac-hit" x="16" y="134" width="72" height="54"/><path class="ac-flow ac-draw" pathLength="1" d="M24 150H84" marker-end="url(#dg-flow)"/><text x="24" y="178" font-size="13" fill="#3b4a44">Births</text></g>
+<g class="ac-k ac-seq" style="--i:2" data-k="grow" tabindex="0" role="button" aria-label="Growing up, a generation"><rect class="ac-hit" x="240" y="134" width="64" height="74"/><path class="ac-flow ac-draw" pathLength="1" d="M240 150H300" marker-end="url(#dg-flow)"/><path class="ac-bars" d="M264 141V159M272 141V159"/><text x="270" y="200" text-anchor="middle" font-size="12" fill="#6b7a74">a generation</text></g>
+<g class="ac-k ac-seq" style="--i:4" data-k="age" tabindex="0" role="button" aria-label="Ageing, over decades"><rect class="ac-hit" x="476" y="134" width="64" height="74"/><path class="ac-flow ac-draw" pathLength="1" d="M476 150H536" marker-end="url(#dg-flow)"/><path class="ac-bars" d="M500 141V159M508 141V159"/><text x="506" y="200" text-anchor="middle" font-size="12" fill="#6b7a74">decades</text></g>
+<g class="ac-k ac-seq" style="--i:6" data-k="deaths" tabindex="0" role="button" aria-label="Deaths"><rect class="ac-hit" x="692" y="134" width="60" height="54"/><path class="ac-flow ac-draw" pathLength="1" d="M692 150H744" marker-end="url(#dg-flow)"/><text x="718" y="178" text-anchor="middle" font-size="13" fill="#3b4a44">Deaths</text></g>
+<g class="ac-k ac-seq" style="--i:1" data-k="children" tabindex="0" role="button" aria-label="Children, a stock"><rect class="ac-stock" x="90" y="118" width="150" height="64" rx="10"/><text x="165" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2925">Children</text></g>
+<g class="ac-k ac-seq" style="--i:3" data-k="working" tabindex="0" role="button" aria-label="Working-age adults, a stock"><rect class="ac-stock" x="306" y="118" width="170" height="64" rx="10"/><text x="391" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2925">Working-age adults</text></g>
+<g class="ac-k ac-seq" style="--i:5" data-k="older" tabindex="0" role="button" aria-label="Older people, a stock"><rect class="ac-stock" x="542" y="118" width="150" height="64" rx="10"/><text x="617" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2925">Older people</text></g>
+<g class="ac-k ac-seq" style="--i:7" data-k="r" tabindex="0" role="button" aria-label="Reinforcing loop: more parents, more births"><path class="ac-hitline" d="M391 116C391 62 54 62 54 140"/><path class="ac-link ac-draw" pathLength="1" d="M391 116C391 62 54 62 54 140" marker-end="url(#dg-ah)"/><text x="222" y="62" text-anchor="middle" font-size="12.5" font-style="italic" fill="#6b7a74">more parents, more births</text><text x="222" y="104" text-anchor="middle" font-family="Oswald,sans-serif" font-size="24" fill="#c0392b">R</text></g>
+<g class="ac-k ac-seq" style="--i:8" data-k="b" tabindex="0" role="button" aria-label="Balancing loop: more older people, more deaths"><path class="ac-hitline" d="M617 184C617 236 718 236 718 184"/><path class="ac-link ac-draw" pathLength="1" d="M617 184C617 236 718 236 718 184" marker-end="url(#dg-ah)"/><text x="668" y="203" text-anchor="middle" font-family="Oswald,sans-serif" font-size="18" fill="#2f7d55">B</text><text x="668" y="252" text-anchor="middle" font-size="12.5" font-style="italic" fill="#6b7a74">more older people, more deaths</text></g>
+<g class="ac-k ac-seq" style="--i:9" data-k="shape" tabindex="0" role="button" aria-label="What shapes the flow of births?"><rect class="ac-infl" x="24" y="262" width="330" height="122" rx="10"/><text x="40" y="288" font-size="13.5" font-weight="600" fill="#1d2925">What shapes the flow of births?</text><text font-size="13" fill="#3b4a44"><tspan x="40" y="311">Marrying later, or not at all</tspan><tspan x="40" y="331">Cost of living and housing</tspan><tspan x="40" y="351">Work and care demands</tspan><tspan x="40" y="371">Beliefs about family and careers</tspan></text><path d="M60 260L54 188" fill="none" stroke="#2f7d55" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#dg-ag)"/></g>
+<g class="ac-dots" aria-hidden="true">
+<circle r="3.5" fill="#fff"><animateMotion dur="1.6s" repeatCount="indefinite" path="M24 150H84"/></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="1.6s" begin="0.8s" repeatCount="indefinite" path="M24 150H84"/></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="4.5s" repeatCount="indefinite" path="M240 150H300"/></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="4.5s" begin="2.25s" repeatCount="indefinite" path="M240 150H300"/></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="6s" repeatCount="indefinite" path="M476 150H536"/></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="6s" begin="3s" repeatCount="indefinite" path="M476 150H536"/></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="1.8s" repeatCount="indefinite" path="M692 150H744"/></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite" path="M692 150H744"/></circle>
+<circle r="4" fill="#c0392b"><animateMotion dur="5s" repeatCount="indefinite" path="M391 116C391 62 54 62 54 140"/></circle>
+<circle r="4" fill="#2f7d55"><animateMotion dur="3.5s" repeatCount="indefinite" path="M617 184C617 236 718 236 718 184"/></circle>
+</g>
 <text x="380" y="300" font-size="12" fill="#6b7a74">Boxes are stocks; thick arrows are flows;</text><text x="380" y="318" font-size="12" fill="#6b7a74">double bars mark a delay. R reinforces, B balances.</text>
 <text x="380" y="360" font-size="11" fill="#6b7a74">&#169; 2026 GSST</text>
 </svg></figure>
@@ -163,6 +182,11 @@
     ks[i].addEventListener("click",function(){pick(this);});
     ks[i].addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();pick(this);}});
   }
+  var svg=document.getElementById("ac-svg");
+  var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function play(){svg.classList.add("ac-go");setTimeout(function(){svg.classList.remove("ac-pre","ac-go");svg.classList.add("ac-live");},10*450+700);}
+  if(reduce||!("IntersectionObserver" in window)){svg.classList.remove("ac-pre");if(!reduce)svg.classList.add("ac-live");}
+  else{var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();play();}},{threshold:0.35});io.observe(svg);}
 })();
 </script>
 </main>
