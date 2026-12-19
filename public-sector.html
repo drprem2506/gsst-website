@@ -131,7 +131,7 @@
         <ol>
           <li><strong>Watch it build.</strong> As you scroll down, the system draws itself, then keeps moving.</li>
           <li><strong>Click or tap any part</strong> to see what it means: the boxes, the arrows (including <em>Moving in</em> and <em>Moving out</em>), the two loops and the green box.</li>
-          <li><strong>Click or tap Children</strong> to follow one generation through the system.</li>
+          <li><strong>Click or tap Children</strong> to follow one generation through the system. To skip ahead, click a later part, such as <em>Working-age adults</em>.</li>
           <li><strong>Make a choice.</strong> At working life, choose whether they have children, then use <em>See the other answer</em> to compare.</li>
         </ol>
       </div>
@@ -217,7 +217,19 @@
     var t=T[el.getAttribute("data-k")];
     info.innerHTML="<strong>"+t[0]+".</strong> "+t[1];
   }
-  function act(el){if(el.getAttribute("data-k")==="children"){startGen();}else{stopGen();clearGen();pick(el);}}
+  function stepIndex(k){for(var i=0;i<STEPS.length;i++){if(STEPS[i][0]===k)return i;}return -1;}
+  function jumpTo(n){
+    if(timer){clearTimeout(timer);timer=null;}
+    clearGen();
+    for(var i=0;i<n;i++){var k=STEPS[i][0];if(k!=="choice"){byKey(k).classList.add("ac-trail");}}
+    running=true;runGen(n);
+  }
+  function act(el){
+    var k=el.getAttribute("data-k"), n=stepIndex(k);
+    if(k==="children"&&!running){startGen();return;}
+    if(running&&n>0){jumpTo(n);return;}
+    stopGen();clearGen();pick(el);
+  }
   for(var i=0;i<ks.length;i++){
     ks[i].addEventListener("click",function(){act(this);});
     ks[i].addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();act(this);}});
