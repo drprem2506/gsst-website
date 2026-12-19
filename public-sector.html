@@ -118,8 +118,8 @@
     </div>
     <div class="card" id="ageing-chain" style="margin-top:24px">
       <h3>A system everyone experiences</h3>
-      <p>Every population is a stock, filled by births and drained by deaths. A birth today shapes the workforce a generation later, so changes take decades to show, and quick fixes are often judged too early.</p>
-      <figure style="margin:16px 0 0;overflow-x:auto"><svg id="ac-svg" class="ac-pre" viewBox="0 40 760 350" role="group" aria-label="The ageing chain. Select a stock, a flow or a loop to learn more." style="width:100%;min-width:620px;height:auto;display:block">
+      <p>Every population is a stock, filled by births, drained by deaths, and changed by people moving in and out. A birth today shapes the workforce a generation later, so changes take decades to show, and quick fixes are often judged too early.</p>
+      <figure style="margin:16px 0 0;overflow-x:auto"><svg id="ac-svg" class="ac-pre" viewBox="0 40 760 350" role="group" aria-label="The ageing chain, with births, deaths and migration. Select a stock, a flow or a loop to learn more." style="width:100%;min-width:620px;height:auto;display:block">
 <defs><marker id="dg-flow" viewBox="0 0 10 10" refX="8" refY="5" markerUnits="userSpaceOnUse" markerWidth="16" markerHeight="16" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8a9893"/></marker><marker id="dg-ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#5d6b66"/></marker><marker id="dg-ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2f7d55"/></marker></defs>
 <g class="ac-k ac-seq" style="--i:0" data-k="births" tabindex="0" role="button" aria-label="Births"><rect class="ac-hit" x="16" y="134" width="72" height="54"/><path class="ac-flow ac-draw" pathLength="1" d="M24 150H84" marker-end="url(#dg-flow)"/><text x="24" y="178" font-size="13" fill="#3b4a44">Births</text></g>
 <g class="ac-k ac-seq" style="--i:2" data-k="grow" tabindex="0" role="button" aria-label="Growing up, a generation"><rect class="ac-hit" x="240" y="134" width="64" height="74"/><path class="ac-flow ac-draw" pathLength="1" d="M240 150H300" marker-end="url(#dg-flow)"/><path class="ac-bars" d="M264 141V159M272 141V159"/><text x="270" y="200" text-anchor="middle" font-size="12" fill="#6b7a74">a generation</text></g>
@@ -127,6 +127,7 @@
 <g class="ac-k ac-seq" style="--i:6" data-k="deaths" tabindex="0" role="button" aria-label="Deaths"><rect class="ac-hit" x="692" y="134" width="60" height="54"/><path class="ac-flow ac-draw" pathLength="1" d="M692 150H744" marker-end="url(#dg-flow)"/><text x="718" y="178" text-anchor="middle" font-size="13" fill="#3b4a44">Deaths</text></g>
 <g class="ac-k ac-seq" style="--i:1" data-k="children" tabindex="0" role="button" aria-label="Children, a stock. Select to follow a generation."><rect class="ac-stock" x="90" y="118" width="150" height="64" rx="10"/><text x="165" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2925">Children</text></g>
 <g class="ac-k ac-seq" style="--i:3" data-k="working" tabindex="0" role="button" aria-label="Working-age adults, a stock"><rect class="ac-stock" x="306" y="118" width="170" height="64" rx="10"/><text x="391" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2925">Working-age adults</text></g>
+<g class="ac-k ac-seq" style="--i:10" data-k="migrate" tabindex="0" role="button" aria-label="Migration, people moving in and out"><rect class="ac-hit" x="300" y="184" width="180" height="62"/><path class="ac-flow ac-draw" pathLength="1" d="M370 246V190" marker-end="url(#dg-flow)"/><path class="ac-flow ac-draw" pathLength="1" d="M412 186V242" marker-end="url(#dg-flow)"/><text x="362" y="232" text-anchor="end" font-size="12" fill="#3b4a44">Moving in</text><text x="420" y="232" font-size="12" fill="#3b4a44">Moving out</text></g>
 <g class="ac-k ac-seq" style="--i:5" data-k="older" tabindex="0" role="button" aria-label="Older people, a stock"><rect class="ac-stock" x="542" y="118" width="150" height="64" rx="10"/><text x="617" y="155" text-anchor="middle" font-size="15" font-weight="600" fill="#1d2925">Older people</text></g>
 <g class="ac-k ac-seq" style="--i:7" data-k="r" tabindex="0" role="button" aria-label="Reinforcing loop: more parents, more births"><path class="ac-hitline" d="M391 116C391 62 54 62 54 140"/><path class="ac-link ac-draw" pathLength="1" d="M391 116C391 62 54 62 54 140" marker-end="url(#dg-ah)"/><text x="222" y="62" text-anchor="middle" font-size="12.5" font-style="italic" fill="#6b7a74">more parents, more births</text><text x="222" y="104" text-anchor="middle" font-family="Oswald,sans-serif" font-size="24" fill="#c0392b">R</text></g>
 <g class="ac-k ac-seq" style="--i:8" data-k="b" tabindex="0" role="button" aria-label="Balancing loop: more older people, more deaths"><path class="ac-hitline" d="M617 184C617 236 718 236 718 184"/><path class="ac-link ac-draw" pathLength="1" d="M617 184C617 236 718 236 718 184" marker-end="url(#dg-ah)"/><text x="668" y="203" text-anchor="middle" font-family="Oswald,sans-serif" font-size="18" fill="#2f7d55">B</text><text x="668" y="252" text-anchor="middle" font-size="12.5" font-style="italic" fill="#6b7a74">more older people, more deaths</text></g>
@@ -145,10 +146,12 @@
 <circle r="3.5" fill="#fff"><animateMotion dur="6s" begin="3s" repeatCount="indefinite" path="M476 150H536"/></circle>
 <circle r="3.5" fill="#fff"><animateMotion dur="1.8s" repeatCount="indefinite" path="M692 150H744"/></circle>
 <circle r="3.5" fill="#fff"><animateMotion dur="1.8s" begin="0.9s" repeatCount="indefinite" path="M692 150H744"/></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="2.4s" repeatCount="indefinite" path="M370 246V190"/></circle>
+<circle r="3.5" fill="#fff"><animateMotion dur="2.4s" begin="1.2s" repeatCount="indefinite" path="M412 186V242"/></circle>
 <circle r="4" fill="#c0392b"><animateMotion dur="5s" repeatCount="indefinite" path="M391 116C391 62 54 62 54 140"/></circle>
 <circle r="4" fill="#2f7d55"><animateMotion dur="3.5s" repeatCount="indefinite" path="M617 184C617 236 718 236 718 184"/></circle>
 </g>
-<text x="380" y="300" font-size="12" fill="#6b7a74">Boxes are stocks; thick arrows are flows;</text><text x="380" y="318" font-size="12" fill="#6b7a74">double bars mark a delay. R reinforces, B balances.</text>
+<text x="380" y="282" font-size="12" fill="#6b7a74">Boxes are stocks; thick arrows are flows;</text><text x="380" y="300" font-size="12" fill="#6b7a74">double bars mark a delay. R reinforces, B balances.</text>
 <text x="380" y="360" font-size="11" fill="#6b7a74">&#169; 2026 GSST</text>
 </svg></figure>
       <div id="ac-info" class="ac-info" aria-live="polite"><strong>Explore the system.</strong> Select any part to see what it means, or click <strong>Children</strong> to follow a generation.</div>
@@ -188,6 +191,7 @@
     deaths:["Deaths, the outflow","As people live longer, fewer leave the stock of older people each year, so the stock grows even if births do not change."],
     r:["The reinforcing loop (R)","More working-age adults means more potential parents and more births, which in time means more working-age adults. The loop runs in reverse too: fewer births today means fewer parents a generation later."],
     b:["The balancing loop (B)","The more older people there are, the more deaths there will be. This loop limits the stock of older people, but longer lives weaken it."],
+    migrate:["Migration, flows in and out","People also move into and out of a population, mostly of working age. Migration changes the working-age stock straight away, without the delay of a generation. How much migration there should be is a choice each society debates."],
     shape:["What shapes the flow of births?","These influences sit in beliefs, such as what a good life or a family looks like, and in structures, such as housing, the cost of living, and work and care. Which matter most, and how they connect, is something to test with data in each setting."]
   };
   var info=document.getElementById("ac-info"), ks=document.querySelectorAll("#ac-svg .ac-k");
@@ -208,6 +212,7 @@
     ["grow","Growing up.","The first delay: around 20 years pass before they join the workforce."],
     ["working","Working life.","They build a career, and many also care for ageing parents. Do they have children?"],
     ["choice"],
+    ["migrate","Moving in and out.","During working life, some people move into the population and others move out. Unlike births, this changes the working-age stock straight away."],
     ["age","Growing older.","The second delay: decades of working life before older age."],
     ["older","Older age.","They join a stock that grows as people live longer."],
     ["deaths","The end of the journey.","One life spans most of a century in this diagram, which is why a change in births takes so long to show. Click Children to follow again."]
@@ -260,7 +265,7 @@
   }
   var svg=document.getElementById("ac-svg");
   var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  function play(){svg.classList.add("ac-go");setTimeout(function(){svg.classList.remove("ac-pre","ac-go");svg.classList.add("ac-live");},10*450+700);}
+  function play(){svg.classList.add("ac-go");setTimeout(function(){svg.classList.remove("ac-pre","ac-go");svg.classList.add("ac-live");},11*450+700);}
   if(reduce||!("IntersectionObserver" in window)){svg.classList.remove("ac-pre");if(!reduce)svg.classList.add("ac-live");}
   else{var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();play();}},{threshold:0.35});io.observe(svg);}
 })();
