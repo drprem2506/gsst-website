@@ -219,10 +219,22 @@
     if (running) { userPaused = true; stop(); } else { userPaused = false; optIn = true; start(); }
     setBtn();
   });
+  var sw = document.getElementById("flux-sowhat");
+  function soWhat(d) {                                   // after a visitor's change: the "So what?" questions
+    if (!sw) return;
+    var k = cellOf(d), area = GRID[Math.floor(k / NC)][k % NC].toLowerCase();
+    sw.innerHTML = "<p><strong>So what?</strong> A change started with " + area + ". Before acting on a change like this, ask:</p>" +
+      "<ol><li><strong>Who else could it reach?</strong> Notice the boxes the ripple crossed into.</li>" +
+      "<li><strong>How might they respond,</strong> and could the effects come back to you?</li>" +
+      "<li><strong>What will you watch</strong> besides your own target, to catch side effects early?</li></ol>" +
+      "<p><a href=\"model.html#step-5\">Try the five questions on a real problem</a></p>";
+    sw.hidden = false;
+  }
   function trigger(d) {                                  // a visitor's own change, from the dot they chose
     var dir = DIR[cellOf(d)], ang = dir.a + dir.s * t;
     d.hops = 5; d.fan = 2; d.dx = Math.cos(ang); d.dy = Math.sin(ang); d.glow = 1; d.wait = -1;
     spread(d);
+    soWhat(d);
     if (!running) { userPaused = false; optIn = true; start(); setBtn(); }
     if (!running) draw();
   }
