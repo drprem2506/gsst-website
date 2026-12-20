@@ -24,6 +24,9 @@
 <script src="feedback.js?v=20261218b" defer></script>
 <script src="visits.js?v=20261213a" defer></script>
 <style>
+.gov-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:1000px){.gov-grid-3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.gov-grid-3{grid-template-columns:1fr}}
 .ac-k{cursor:pointer;outline:none}
 .ac-hit{fill:transparent}
 .ac-hitline{fill:none;stroke:transparent;stroke-width:18}
@@ -103,7 +106,7 @@
       <p>Building this capability within the public service is an ongoing process, regardless of a country&rsquo;s level of development. Even well-established governments face the challenge of working across institutional boundaries. Strengthening this capability helps public services respond to complex challenges and sustain progress across successive policies and programmes.</p>
     </div>
     <h3 class="gov-sub">Four patterns that often go unnoticed</h3>
-    <div class="grid-4 gov-grid"><article class="tile"><h3>Fixes that backfire</h3><p>Well-meant policies and rules can set off reactions that undo them, and sometimes make the original problem worse.</p></article><article class="tile"><h3>Working in silos</h3><p>Each ministry, agency, board committee or department sees only its own part, while the problems cross their boundaries.</p></article><article class="tile"><h3>Short horizons</h3><p>Budget, reporting and electoral cycles reward quick fixes over the structures that keep problems going.</p></article><article class="tile"><h3>Accountability for events</h3><p>Reviews ask what went wrong this time, rather than what keeps producing the same result.</p></article></div>
+    <div class="grid-4 gov-grid"><article class="tile"><h3>Fixes that backfire</h3><p>Well-meant policies and rules can set off reactions that undo them, and sometimes make the original problem worse.</p></article><article class="tile"><h3>Working in silos</h3><p>Each ministry, agency, board committee or department sees only its own part, and often a different purpose for the whole, while the problems cross their boundaries.</p></article><article class="tile"><h3>Short horizons</h3><p>Budget, funding, reporting and electoral cycles reward quick fixes over the structures that keep problems going. What is funded and measured shapes what agencies do.</p></article><article class="tile"><h3>Accountability for events</h3><p>Reviews ask what went wrong this time, rather than what keeps producing the same result.</p></article></div>
     <div class="gov-try"><div><span class="eyebrow">Interactive model</span><h3>Optimising Whole-of-Government</h3><p>Zoom in on the boundaries between four agencies serving the same families. Change how they work, and see why each can hit its own target while the whole falls short.</p></div><a class="btn" href="optimising-wog.html">Try Optimising WOG</a></div>
     <p class="hint">Systems researchers call the first pattern &ldquo;policy resistance&rdquo;: an intervention defeated by the system&rsquo;s own response to it (John Sterman, MIT, 2006). The OECD has called for systems approaches to public challenges that cross administrative boundaries (<em>Systems Approaches to Public Sector Challenges</em>, 2017). Some governments have also published practical systems thinking toolkits for their public servants.</p>
   </div>
@@ -116,11 +119,13 @@
       <h2>Challenges that cross boundaries</h2>
       <p>These challenges have something in common: their causes and their effects sit in different agencies, and they unfold over years rather than months.</p>
     </div>
-    <div class="grid-4 gov-grid">
+    <div class="grid-4 gov-grid gov-grid-3">
       <article class="tile"><h3>Working across agencies</h3><p>Agencies can each meet their own targets while the overall result falls short. <a href="optimising-wog.html">Try Optimising WOG</a> to see why.</p></article>
       <article class="tile"><h3>Shared capability</h3><p>Centres of Excellence (CoEs) can spread expertise across agencies, or become another silo. <em class="soon-tag">Coming soon</em> An extension to Optimising WOG.</p></article>
       <article class="tile"><h3>Ageing and demographic change</h3><p>Fewer births and longer lives affect families, workplaces and public services for decades. Seeing the delays helps avoid judging quick fixes too early. <a href="#ageing-chain">See the system</a>.</p></article>
       <article class="tile"><h3>Legacy systems and digital change</h3><p>Fixing old systems one problem at a time can make them more fragile. The lasting gains come from changing the structures and ways of working behind them.</p></article>
+      <article class="tile"><h3>Health and care</h3><p>Health and care services sit within a wider system of families, workplaces and communities. A change in one part, such as how care is paid for, ripples through the rest, and an ageing population adds to the demand.</p></article>
+      <article class="tile"><h3>Watching the ripples</h3><p>A change can hit its target and still cause harm elsewhere. Checking the ripples before acting, and watching more than the target afterwards, catches side effects early.</p></article>
     </div>
     <div class="card" id="ageing-chain" style="margin-top:24px">
       <h3>A system everyone experiences</h3>
