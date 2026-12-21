@@ -680,3 +680,40 @@ body.presenting .ss-brand { position: fixed; left: 0; right: 0; bottom: 0; margi
 .flux-sowhat p{margin:0 0 4px}
 .flux-sowhat ol{margin:2px 0 6px;padding-left:1.3em}
 .flux-sowhat li{margin:2px 0}
+
+/* Fix It Fast game (Home page) */
+.fif-section { padding: 64px 0; }
+.fif-head { max-width: 760px; margin-bottom: 24px; }
+.fif { max-width: 960px; }
+.fif-stage { position: relative; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); background: #3a2414; }
+.fif-stage svg { display: block; width: 100%; height: auto; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.fif-card { position: absolute; left: 50%; top: 40%; transform: translate(-50%, -50%); width: min(440px, 88%); background: rgba(255,255,255,.97); border-radius: 14px; padding: 20px 22px; box-shadow: 0 10px 30px rgba(0,0,0,.25); text-align: center; }
+.fif-card p { margin: 0 0 12px; }
+.fif-q { font-weight: 700; font-size: 1.15rem; }
+.fif-hole { cursor: pointer; outline: none; }
+.fif-hole:focus-visible .fif-rim { stroke: #fff; stroke-width: 4; }
+.fif-mole { transition: transform .18s ease-out; }
+.fif-sign { font-family: "Oswald", sans-serif; font-size: 22px; fill: #33200d; }
+.fif-burst { transform-box: fill-box; transform-origin: center; pointer-events: none; }
+.fif-boom { animation: fif-boom .32s ease-out; }
+@keyframes fif-boom { 0% { opacity: 1; transform: scale(.6); } 100% { opacity: 0; transform: scale(1.3); } }
+.fif-leader { transition: transform 1.2s ease-in-out; pointer-events: none; }
+.fif-armr { transform: rotate(-28deg); }
+.fif-swing .fif-armr { animation: fif-swing .3s ease-in-out; }
+@keyframes fif-swing { 0% { transform: rotate(-28deg); } 30% { transform: rotate(-55deg); } 60% { transform: rotate(40deg); } 100% { transform: rotate(-28deg); } }
+.fif-tired .fif-armr { transform: rotate(65deg); transition: transform .4s; }
+.fif-tag { font-family: "Oswald", sans-serif; font-size: 16px; fill: #fff; letter-spacing: .04em; }
+.fif-board-t { font: 700 18px "Source Sans 3", sans-serif; fill: #fff; }
+.fif-board-n { font: 600 26px "Oswald", sans-serif; fill: #ffc24d; }
+.fif-board-y { font: 700 15px "Source Sans 3", sans-serif; fill: #fff; }
+.fif-net { opacity: 0; transition: opacity 1.2s; }
+.fif-revealed .fif-net { opacity: 1; }
+.fif-part { cursor: pointer; outline: none; }
+.fif-part:focus-visible > circle:nth-child(2), .fif-part.fif-on > circle:nth-child(2) { stroke: #fff; stroke-width: 5; }
+.fif-plabel { font: 700 19px "Source Sans 3", sans-serif; fill: #fff6e0; paint-order: stroke; stroke: #2a180b; stroke-width: 5px; stroke-linejoin: round; }
+.fif-info { margin-top: 16px; background: #fff; border: 1px solid var(--line); border-top: 3px solid var(--green); border-radius: 10px; padding: 18px 20px; }
+.fif-info p { margin: 0 0 8px; }
+.fif-end { margin-top: 14px; padding-top: 14px; border-top: 1px solid var(--line); }
+.fif-copy { font-size: .85rem; color: var(--muted); margin-top: 10px; text-align: right; }
+@media (max-width: 600px) { .fif-card { padding: 14px 16px; top: 38%; } .fif-card p { font-size: .95rem; margin-bottom: 8px; } .fif-q { font-size: 1rem; } }
+@media (prefers-reduced-motion: reduce) { .fif-mole, .fif-leader, .fif-net { transition: none; } .fif-swing .fif-armr { animation: none; } }
