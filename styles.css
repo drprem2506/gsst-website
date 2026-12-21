@@ -725,3 +725,12 @@ body.presenting .ss-brand { position: fixed; left: 0; right: 0; bottom: 0; margi
 .botg-svg { display: block; width: 100%; max-width: 520px; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
 .botg-t { font: 18px "Source Sans 3", sans-serif; fill: var(--muted); }
 .botg-fig figcaption { font-size: .92rem; color: var(--muted); margin-top: 6px; }
+.org-botg { max-width: 560px; margin: 0 0 20px; }
+.ps-botg { max-width: 560px; margin-top: 20px; }
+
+/* Stocks and flows box (Our Model, question 3) */
+.sf p { margin: 0 0 10px; }
+.sf-h { margin-top: 14px !important; }
+.sf-q { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin: 0 0 8px; background: #fff; }
+.sf-q summary { cursor: pointer; font-weight: 600; }
+.sf-q p { margin: 8px 0 2px; color: var(--muted); }
