@@ -717,3 +717,11 @@ body.presenting .ss-brand { position: fixed; left: 0; right: 0; bottom: 0; margi
 .fif-copy { font-size: .85rem; color: var(--muted); margin-top: 10px; text-align: right; }
 @media (max-width: 600px) { .fif-card { padding: 14px 16px; top: 38%; } .fif-card p { font-size: .95rem; margin-bottom: 8px; } .fif-q { font-size: 1rem; } }
 @media (prefers-reduced-motion: reduce) { .fif-mole, .fif-leader, .fif-net { transition: none; } .fif-swing .fif-armr { animation: none; } }
+
+/* Behaviour-over-time box (Our Model, question 2) */
+.botg-tips { margin: 8px 0 12px; padding-left: 1.3em; }
+.botg-tips li { margin-bottom: 8px; }
+.botg-fig { margin: 12px 0 8px; }
+.botg-svg { display: block; width: 100%; max-width: 520px; height: auto; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+.botg-t { font: 18px "Source Sans 3", sans-serif; fill: var(--muted); }
+.botg-fig figcaption { font-size: .92rem; color: var(--muted); margin-top: 6px; }

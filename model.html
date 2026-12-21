@@ -19,7 +19,7 @@
 <meta name="twitter:description" content="Five questions that take you from what happened to where one small change could make the biggest difference.">
 <meta name="twitter:image" content="https://globalsystemsthinking.org/assets/share/og-model.jpg">
 <link rel="icon" type="image/png" href="assets/favicon.png">
-<link rel="stylesheet" href="styles.css?v=20261221a">
+<link rel="stylesheet" href="styles.css?v=20261221b">
 <script src="share.js?v=20261124a" defer></script>
 <script src="feedback.js?v=20261218b" defer></script>
 <script src="visits.js?v=20261213a" defer></script>
@@ -191,11 +191,12 @@ const STEPS = [
     roots:"Events are the visible tip of the iceberg model used by Peter Senge and Daniel Kim." },
   { id:"pattern", future:"What trends and early signs are emerging now?", sq:["What keeps", "happening?"], n:2, title:"The pattern", q:"What do the facts show over time, and what has been building up?", col:"#f9d48a",
     body:"A single event can mislead. A pattern over weeks, months or years shows what keeps repeating. Many problems that seem sudden have been building up quietly, like water filling a bathtub until it overflows.",
+    extra:'<details class="more more-box botg"><summary>How to sketch a pattern over time</summary><ol class="botg-tips"><li><strong>Put time along the bottom.</strong> Choose a clear start and end, and be ready to say why. Then look at where the line turns, and ask what happened at that point.</li><li><strong>Name one thing up the side.</strong> Use a neutral name, such as &ldquo;Trust in the team&rdquo;, not &ldquo;More trust&rdquo;. A rising line labelled &ldquo;more trust&rdquo; is hard to read.</li><li><strong>Graph soft things too.</strong> Stress, morale or trust can go on a simple scale from low to high. The shape matters more than the exact numbers.</li><li><strong>Add a second line to compare.</strong> Two lines on one graph, such as overtime and errors, can hint at a connection. Label each line clearly.</li><li><strong>Compare sketches.</strong> Ask several people to draw the same thing on their own. Different lines reveal different views of what is happening, which is often where the most useful conversations begin.</li></ol><figure class="botg-fig"><svg viewBox="0 0 520 230" role="img" aria-label="Example graph: late deliveries per week over 24 weeks, from January to June. The line stays low, then jumps up in the two weeks after each of three product releases, and falls back again." class="botg-svg"><line x1="58" y1="180" x2="500" y2="180" stroke="#56655f" stroke-width="1.5"/><line x1="58" y1="20" x2="58" y2="180" stroke="#56655f" stroke-width="1.5"/><line x1="125" y1="20" x2="125" y2="180" stroke="#c8372d" stroke-width="1" stroke-dasharray="4 4"/><path d="M119 194L131 194L125 183Z" fill="#c8372d"/><line x1="279" y1="20" x2="279" y2="180" stroke="#c8372d" stroke-width="1" stroke-dasharray="4 4"/><path d="M273 194L285 194L279 183Z" fill="#c8372d"/><line x1="433" y1="20" x2="433" y2="180" stroke="#c8372d" stroke-width="1" stroke-dasharray="4 4"/><path d="M427 194L439 194L433 183Z" fill="#c8372d"/><polyline points="58,148 77,148 96,132 116,148 135,84 154,52 173,100 193,132 212,148 231,148 250,132 269,148 289,68 308,36 327,84 346,132 365,148 385,132 404,148 423,148 442,68 462,52 481,100 500,132" fill="none" stroke="#2c7a55" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><text x="50" y="25" text-anchor="end" class="botg-t">10</text><text x="50" y="184" text-anchor="end" class="botg-t">0</text><text x="58" y="214" class="botg-t">Jan</text><text x="500" y="214" text-anchor="end" class="botg-t">Jun</text><text x="279" y="214" text-anchor="middle" class="botg-t">Weeks</text><text transform="translate(16 100) rotate(-90)" text-anchor="middle" class="botg-t">Late deliveries per week</text></svg><figcaption>Example: late deliveries jump in the weeks after each product release (marked in red), then settle. The pattern points to something the releases set off, not to a few bad weeks.</figcaption></figure><p>You will see graphs like this in the <a href="simulation.html">Deadline simulation</a>, which charts on-time delivery and what builds up behind it, and in the <a href="pattern.html">Pattern explorer</a>, which charts your own figures.</p><p class="hint">Graphs of behaviour over time come from system dynamics, founded by Jay Forrester at MIT in the 1950s.</p></details>',
     signs:["Plenty of opinions and impressions, but few figures or records.","“This again.”","A crisis that “came out of nowhere”, but had warning signs.","Things improve for a while, then slide back."],
     tryit:["Check the facts: where do the figures come from, and what is missing or filtered?","Sketch a simple line over time: is it rising, falling, or swinging up and down?","Ask what is filling up (complaints, fatigue, unreported issues) and what drains it.",'<a href="pattern.html">Try the pattern explorer: see where your figures are heading if nothing changes</a>'],
     example:'A team charts its late deliveries week by week, and sees that most come in the fortnight after each product release.',
     habit:"Notice patterns",
-    roots:"Behaviour-over-time graphs (Waters Center for Systems Thinking); stocks, flows and delays (Jay Forrester, Donella Meadows)." },
+    roots:"Behaviour-over-time graphs, from system dynamics (Jay Forrester, MIT); stocks, flows and delays (Jay Forrester, Donella Meadows)." },
   { id:"structure", future:"What structures would make that future more likely?", sq:["What keeps", "it going?"], n:3, title:"The structure", q:"What keeps it going?", col:"#9fd8e6",
     body:"This is the outer ring in the diagram on the first panel: the structure around the people. Structure is more than an organisation chart. Look at three things: what feeds what, what builds up slowly, and how information and rules shape decisions.",
     subs:[
@@ -221,7 +222,7 @@ const STEPS = [
     tryit:["Ask “and then what?” at least twice before acting.","Check the ripples: who else could this change affect, and how might they respond? Watch those effects as well as your target.","Try it on a small scale first, and agree how you will know it is working."],
     example:'Measure and reward issues raised early and fixed, not the fewest incidents. The same loop starts turning the other way.',
     habit:"Test small changes",
-    roots:"Leverage points (Donella Meadows); testing ideas and considering consequences (Waters Center for Systems Thinking); managing interdependent opposites (Barry Johnson, <em>Polarity Management</em>; Philip Ramsey)." }
+    roots:"Leverage points (Donella Meadows); the habits of testing ideas before acting and considering their consequences; managing interdependent opposites (Barry Johnson, <em>Polarity Management</em>; Philip Ramsey)." }
 ];
 
 const NS = "http://www.w3.org/2000/svg";
@@ -286,7 +287,7 @@ function list(items) { return "<ul>" + items.map(i => "<li>" + i + "</li>").join
 function show(i) {
   const s = STEPS[i];
   Object.values(nodeEls).forEach(n => n.classList.remove("active")); nodeEls[i].classList.add("active");
-  let h = `<div class="eyebrow">${s.n ? "Step " + s.n + " of 5" : "The big idea"}</div><h2>${s.title}</h2><p class="q">${s.q}</p><p>${s.body}</p>`;
+  let h = `<div class="eyebrow">${s.n ? "Step " + s.n + " of 5" : "The big idea"}</div><h2>${s.title}</h2><p class="q">${s.q}</p><p>${s.body}</p>${s.extra || ""}`;
   if (s.subs) h += "<h3>" + (s.subsHead || "Look at three things") + "</h3>" + list(s.subs.map(([a, b]) => `<strong>${a}:</strong> ${b}`));
   if (s.hidden) h += "<h3>Three kinds of hidden system</h3>" + list(s.hidden.map(([a, b]) => `<strong>${a}:</strong> ${b}`)) + `<p>${s.hiddenNote}</p>`;
   h += "<h3>Signs you may notice</h3>" + list(s.signs);
@@ -294,7 +295,7 @@ function show(i) {
   if (s.example) h += `<h3>Example</h3><p>${s.example}</p>`;
   if (s.future) h += `<h3>Shaping a future</h3><p>${s.future}</p>`;
   if (s.habit) h += `<h3>Practice</h3><p>${s.habit}. <a href="health-check.html">See how your organisation does in the Thinking Smarter Check</a></p>`;
-  h += `<p class="roots"><strong>Rooted in:</strong> ${s.roots}</p>`;
+  h += `<p class="roots"><strong>Draws on:</strong> ${s.roots}</p>`;
   const prev = i > 0 ? `<button data-go="${i - 1}">&larr; Back</button>` : "";
   const next = i < STEPS.length - 1 ? `<button class="primary" data-go="${i + 1}">Next: ${STEPS[i + 1].title} &rarr;</button>` : `<button class="primary" data-go="1">Back to the story: a new cycle &#8635;</button>`;
   h += `<div class="navb">${prev}${next}</div>`;
