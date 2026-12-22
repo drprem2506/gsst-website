@@ -734,3 +734,9 @@ body.presenting .ss-brand { position: fixed; left: 0; right: 0; bottom: 0; margi
 .sf-q { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin: 0 0 8px; background: #fff; }
 .sf-q summary { cursor: pointer; font-weight: 600; }
 .sf-q p { margin: 8px 0 2px; color: var(--muted); }
+
+/* Three questions for the meeting room (Our Model page) */
+.three-q h3 { margin: 18px 0 6px; }
+.three-q ul { margin: 6px 0 12px; padding-left: 1.2em; }
+.tq-list { margin: 8px 0 14px; padding-left: 1.4em; font-family: "Oswald", sans-serif; font-size: 1.35rem; line-height: 1.5; color: var(--green-deep, #1f5c40); }
+.tq-list li { margin-bottom: 4px; }
